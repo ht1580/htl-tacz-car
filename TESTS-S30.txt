@@ -1,0 +1,254 @@
+PASS apexfovmdh installed=true
+PASS effective_fov_config clFovScale=1.55 mode=APEX_LINEAR hipModelScale=1.0 adsModelScale=1.0 smoothness=22.0 sensitivity=MDH mdh=0.0 size=1600x900
+PASS car/stack/heavy_ammo max=60 stack=60 total=61
+PASS car/stack/light_ammo max=60 stack=60 total=61
+PASS car/base caliber=htl_arms:heavy_ammo
+PASS car/skin/base/display expected=htl_arms:car_display actual=htl_arms:car_display texture=htl_arms:textures/gun/uv/car_base.png
+PASS car/skin/mythic/install item=htl_arms:mythic display=htl_arms:htl_skin/mythic/htl_arms/car
+PASS car/skin/mythic/display expected=htl_arms:htl_skin/mythic/htl_arms/car actual=htl_arms:htl_skin/mythic/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage1.png
+PASS car/skin/mythic/remove returned=1 display=tacz:default
+PASS car/skin/mythic/restore base display after removal
+PASS car/skin/mythic_evolved/install item=htl_arms:mythic_evolved display=htl_arms:htl_skin/mythic_evolved/htl_arms/car
+PASS car/skin/mythic_evolved/display expected=htl_arms:htl_skin/mythic_evolved/htl_arms/car actual=htl_arms:htl_skin/mythic_evolved/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage2.png
+PASS car/skin/mythic_evolved/remove returned=1 display=tacz:default
+PASS car/skin/mythic_evolved/restore base display after removal
+PASS car/skin/mythic_rt01/install item=htl_arms:mythic_rt01 display=htl_arms:htl_skin/mythic_rt01/htl_arms/car
+PASS car/skin/mythic_rt01/display expected=htl_arms:htl_skin/mythic_rt01/htl_arms/car actual=htl_arms:htl_skin/mythic_rt01/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage3.png
+PASS car/skin/mythic_rt01/remove returned=1 display=tacz:default
+PASS car/skin/mythic_rt01/restore base display after removal
+PASS car/skin/mythic_rt02/install item=htl_arms:mythic_rt02 display=htl_arms:htl_skin/mythic_rt02/htl_arms/car
+PASS car/skin/mythic_rt02/display expected=htl_arms:htl_skin/mythic_rt02/htl_arms/car actual=htl_arms:htl_skin/mythic_rt02/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage4.png
+PASS car/skin/mythic_rt02/remove returned=1 display=tacz:default
+PASS car/skin/mythic_rt02/restore base display after removal
+PASS car/skin/mythic_rt03/install item=htl_arms:mythic_rt03 display=htl_arms:htl_skin/mythic_rt03/htl_arms/car
+PASS car/skin/mythic_rt03/display expected=htl_arms:htl_skin/mythic_rt03/htl_arms/car actual=htl_arms:htl_skin/mythic_rt03/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage5.png
+PASS car/skin/mythic_rt03/remove returned=1 display=tacz:default
+PASS car/skin/mythic_rt03/restore base display after removal
+PASS car/skin/mythic_base_rt01/install item=htl_arms:mythic_base_rt01 display=htl_arms:htl_skin/mythic_base_rt01/htl_arms/car
+PASS car/skin/mythic_base_rt01/display expected=htl_arms:htl_skin/mythic_base_rt01/htl_arms/car actual=htl_arms:htl_skin/mythic_base_rt01/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage3.png
+PASS car/skin/mythic_base_rt01/remove returned=1 display=tacz:default
+PASS car/skin/mythic_base_rt01/restore base display after removal
+PASS car/skin/mythic_base_rt02/install item=htl_arms:mythic_base_rt02 display=htl_arms:htl_skin/mythic_base_rt02/htl_arms/car
+PASS car/skin/mythic_base_rt02/display expected=htl_arms:htl_skin/mythic_base_rt02/htl_arms/car actual=htl_arms:htl_skin/mythic_base_rt02/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage4.png
+PASS car/skin/mythic_base_rt02/remove returned=1 display=tacz:default
+PASS car/skin/mythic_base_rt02/restore base display after removal
+PASS car/skin/mythic_base_rt03/install item=htl_arms:mythic_base_rt03 display=htl_arms:htl_skin/mythic_base_rt03/htl_arms/car
+PASS car/skin/mythic_base_rt03/display expected=htl_arms:htl_skin/mythic_base_rt03/htl_arms/car actual=htl_arms:htl_skin/mythic_base_rt03/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage5.png
+PASS car/skin/mythic_base_rt03/remove returned=1 display=tacz:default
+PASS car/skin/mythic_base_rt03/restore base display after removal
+PASS car/install/barrel_stabilizer_1 expectedAllowed=true installed=true consumed=true
+PASS car/unload/barrel_stabilizer_1 itemReturned=true
+PASS car/install/barrel_stabilizer_2 expectedAllowed=true installed=true consumed=true
+PASS car/unload/barrel_stabilizer_2 itemReturned=true
+PASS car/install/barrel_stabilizer_3 expectedAllowed=true installed=true consumed=true
+PASS car/unload/barrel_stabilizer_3 itemReturned=true
+PASS car/install/barrel_stabilizer_4 expectedAllowed=true installed=true consumed=true
+PASS car/unload/barrel_stabilizer_4 itemReturned=true
+PASS car/install/laser_sight_1 expectedAllowed=true installed=true consumed=true
+PASS car/unload/laser_sight_1 itemReturned=true
+PASS car/install/laser_sight_2 expectedAllowed=true installed=true consumed=true
+PASS car/unload/laser_sight_2 itemReturned=true
+PASS car/install/laser_sight_3 expectedAllowed=true installed=true consumed=true
+PASS car/unload/laser_sight_3 itemReturned=true
+PASS car/install/laser_sight_4 expectedAllowed=true installed=true consumed=true
+PASS car/unload/laser_sight_4 itemReturned=true
+PASS car/install/light_mag_1 expectedAllowed=true installed=true consumed=true
+PASS car/unload/light_mag_1 itemReturned=true
+PASS car/install/light_mag_2 expectedAllowed=true installed=true consumed=true
+PASS car/unload/light_mag_2 itemReturned=true
+PASS car/install/light_mag_3 expectedAllowed=true installed=true consumed=true
+PASS car/unload/light_mag_3 itemReturned=true
+PASS car/install/light_mag_4 expectedAllowed=true installed=true consumed=true
+PASS car/unload/light_mag_4 itemReturned=true
+PASS car/install/heavy_mag_1 expectedAllowed=true installed=true consumed=true
+PASS car/unload/heavy_mag_1 itemReturned=true
+PASS car/install/heavy_mag_2 expectedAllowed=true installed=true consumed=true
+PASS car/unload/heavy_mag_2 itemReturned=true
+PASS car/install/heavy_mag_3 expectedAllowed=true installed=true consumed=true
+PASS car/unload/heavy_mag_3 itemReturned=true
+PASS car/install/heavy_mag_4 expectedAllowed=true installed=true consumed=true
+PASS car/unload/heavy_mag_4 itemReturned=true
+PASS car/install/standard_stock_1 expectedAllowed=true installed=true consumed=true
+PASS car/unload/standard_stock_1 itemReturned=true
+PASS car/install/standard_stock_2 expectedAllowed=true installed=true consumed=true
+PASS car/unload/standard_stock_2 itemReturned=true
+PASS car/install/standard_stock_3 expectedAllowed=true installed=true consumed=true
+PASS car/unload/standard_stock_3 itemReturned=true
+PASS car/install/barrel_stabilizer_4 expectedAllowed=true installed=true consumed=true
+PASS car/install/tactical_laser expectedAllowed=false installed=false consumed=false
+PASS car/unload/barrel_stabilizer_4 itemReturned=true
+PASS car/install/overflow_mag expectedAllowed=true installed=true consumed=true
+PASS car/overflow-alone capacity=36 reload=1.45
+PASS car/install/tactical_laser expectedAllowed=true installed=true consumed=true
+PASS car/install/barrel_stabilizer_4 expectedAllowed=false installed=false consumed=false
+PASS car/install/agile_stock expectedAllowed=true installed=true consumed=true
+PASS car/three-red capacity=29 reload=0.78300005 draw=0.75 adsRecoil=1.6 hipRecoil=1.0 moveBonus=0.15 adsBonus=0.25 appliedMove=0.15000000596046448 hipSpreadRatio=0.6000000238418579
+PASS car/red-ads-speed appliedAdsMove=0.25
+PASS car/unload/overflow_mag itemReturned=true
+PASS car/unload/tactical_laser itemReturned=true
+PASS car/unload/agile_stock itemReturned=true
+PASS car/install/heavy_mag_4 expectedAllowed=true installed=true consumed=true
+PASS car/install/laser_sight_4 expectedAllowed=true installed=true consumed=true
+PASS car/install/barrel_stabilizer_4 expectedAllowed=false installed=false consumed=false
+PASS car/install/digital_threat expectedAllowed=true installed=true consumed=true
+PASS car/gold capacity=30 hipRecoil=0.75 hipSpreadRatio=0.5 threatRange=64
+PASS car/gold-holster Balance[mag=30, heavy=23, light=58]
+PASS car/unload/heavy_mag_4 itemReturned=true
+PASS car/unload/laser_sight_4 itemReturned=true
+PASS car/unload/digital_threat itemReturned=true
+PASS car/install/ranger expectedAllowed=false installed=false consumed=false
+PASS car/install/aog expectedAllowed=false installed=false consumed=false
+PASS car/install/heavy_mag_3 expectedAllowed=true installed=true consumed=true
+PASS car/hopup-client-sync slots=galvanic_gavel,accelerator waited=0
+PASS car/gavel-disruptor mode=disruptor armor=8 damageScale=1.2
+PASS car/gavel/10-heavy-20-light/before caliber=htl_arms:heavy_ammo mag=30 balance=Balance[mag=0, heavy=10, light=20]
+PASS car/gavel/10-heavy-20-light/key reserve=30 active=htl_arms:heavy_ammo key=key.keyboard.r
+PASS car/gavel/10-heavy-20-light/reload-start state=EMPTY_RELOAD_FEEDING reloads=1
+PASS car/gavel/10-heavy-20-light/reload-end before=Balance[mag=0, heavy=10, light=20] after=Balance[mag=30, heavy=0, light=0] total=30 first=htl_arms:heavy_ammo reloads=1 shots=0
+PASS car/gavel/10-heavy-20-light/client Balance[mag=30, heavy=0, light=0]
+PASS car/gavel-fire-select balance=Balance[mag=30, heavy=0, light=0] reloads=1 fireMode=AUTO
+PASS car/gavel-hammerpoint mode=hammerpoint damageScale=1.2
+PASS car/gavel-client mode=hammerpoint mag=30
+PASS car/accelerator syntheticHitXp=3 firstKillCharge=15 sevenKillXp=70 charge=0 speed=true
+PASS car/accelerator-client hop=accelerator
+PASS car/hopup-remove slot empty and item returned
+PASS car/gavel/shrink Balance[mag=20, heavy=0, light=3]
+PASS car/gavel/after-removal/return afterSwitch=Balance[mag=0, heavy=3, light=20] active=htl_arms:light_ammo
+PASS car/install/heavy_mag_3 expectedAllowed=true installed=true consumed=true
+PASS car/hopup-client-sync slots=galvanic_gavel,accelerator waited=0
+PASS car/gavel/short/before caliber=htl_arms:heavy_ammo mag=30 balance=Balance[mag=0, heavy=7, light=4]
+PASS car/gavel/short/key reserve=11 active=htl_arms:heavy_ammo key=key.keyboard.r
+PASS car/gavel/short/reload-start state=EMPTY_RELOAD_FEEDING reloads=1
+PASS car/gavel/short/reload-end before=Balance[mag=0, heavy=7, light=4] after=Balance[mag=11, heavy=0, light=0] total=11 first=htl_arms:heavy_ammo reloads=1 shots=0
+PASS car/gavel/short/client Balance[mag=11, heavy=0, light=0]
+PASS car/gavel/tactical/before caliber=htl_arms:heavy_ammo mag=30 balance=Balance[mag=11, heavy=5, light=23]
+PASS car/gavel/tactical/key reserve=28 active=htl_arms:heavy_ammo key=key.keyboard.r
+PASS car/gavel/tactical/reload-start state=TACTICAL_RELOAD_FEEDING reloads=1
+PASS car/gavel/tactical/reload-end before=Balance[mag=11, heavy=5, light=23] after=Balance[mag=30, heavy=0, light=9] total=39 first=htl_arms:heavy_ammo reloads=1 shots=0
+PASS car/gavel/tactical/client Balance[mag=30, heavy=0, light=9]
+PASS car/gavel/tactical/return afterSwitch=Balance[mag=0, heavy=12, light=27] active=htl_arms:light_ammo
+PASS car/install/heavy_mag_3 expectedAllowed=true installed=true consumed=true
+PASS car/hopup-client-sync slots=galvanic_gavel,accelerator waited=0
+PASS car/gavel/heavy-only/before caliber=htl_arms:heavy_ammo mag=30 balance=Balance[mag=0, heavy=35, light=0]
+PASS car/gavel/heavy-only/key reserve=35 active=htl_arms:heavy_ammo key=key.keyboard.r
+PASS car/gavel/heavy-only/reload-start state=EMPTY_RELOAD_FEEDING reloads=1
+PASS car/gavel/heavy-only/reload-end before=Balance[mag=0, heavy=35, light=0] after=Balance[mag=30, heavy=5, light=0] total=35 first=htl_arms:heavy_ammo reloads=1 shots=0
+PASS car/gavel/heavy-only/client Balance[mag=30, heavy=5, light=0]
+PASS car/install/heavy_mag_3 expectedAllowed=true installed=true consumed=true
+PASS car/hopup-client-sync slots=galvanic_gavel,accelerator waited=0
+PASS car/gavel/light-only/before caliber=htl_arms:heavy_ammo mag=30 balance=Balance[mag=0, heavy=0, light=36]
+PASS car/gavel/light-only/key reserve=36 active=htl_arms:heavy_ammo key=key.keyboard.r
+PASS car/gavel/light-only/reload-start state=EMPTY_RELOAD_FEEDING reloads=1
+PASS car/gavel/light-only/reload-end before=Balance[mag=0, heavy=0, light=36] after=Balance[mag=30, heavy=0, light=6] total=36 first=htl_arms:light_ammo reloads=1 shots=0
+PASS car/gavel/light-only/client Balance[mag=30, heavy=0, light=6]
+PASS car/install/heavy_mag_3 expectedAllowed=true installed=true consumed=true
+PASS car/hopup-client-sync slots=galvanic_gavel,accelerator waited=0
+PASS car/gavel/light-first/before caliber=htl_arms:light_ammo mag=30 balance=Balance[mag=0, heavy=34, light=12]
+PASS car/gavel/light-first/key reserve=46 active=htl_arms:light_ammo key=key.keyboard.r
+PASS car/gavel/light-first/reload-start state=EMPTY_RELOAD_FEEDING reloads=1
+PASS car/gavel/light-first/reload-end before=Balance[mag=0, heavy=34, light=12] after=Balance[mag=30, heavy=16, light=0] total=46 first=htl_arms:light_ammo reloads=1 shots=0
+PASS car/gavel/light-first/client Balance[mag=30, heavy=16, light=0]
+PASS car/gavel/light-first/return afterSwitch=Balance[mag=0, heavy=34, light=12] active=htl_arms:heavy_ammo
+PASS car/install/light_mag_4 expectedAllowed=true installed=true consumed=true
+PASS car/light_mag_4/light_ammo/before caliber=htl_arms:light_ammo mag=30 balance=Balance[mag=0, heavy=53, light=58]
+PASS car/light_mag_4/light_ammo/key reserve=58 active=htl_arms:light_ammo key=key.keyboard.r
+PASS car/light_mag_4/light_ammo/reload-start state=EMPTY_RELOAD_FEEDING reloads=1
+PASS car/light_mag_4/light_ammo/reload-end before=Balance[mag=0, heavy=53, light=58] after=Balance[mag=30, heavy=53, light=28] total=111 first=htl_arms:light_ammo reloads=1 shots=0
+PASS car/light_mag_4/light_ammo/client Balance[mag=30, heavy=53, light=28]
+PASS car/rui/light_ammo icon=htl_arms:textures/ammo/slot/light_ammo.png loaded=30 capacity=30 reserve=28 effect=null
+PASS car/light_mag_4/light_ammo/return afterSwitch=Balance[mag=0, heavy=53, light=58] active=htl_arms:heavy_ammo
+PASS car/install/light_mag_4 expectedAllowed=true installed=true consumed=true
+PASS car/light_mag_4/heavy_ammo/before caliber=htl_arms:heavy_ammo mag=30 balance=Balance[mag=0, heavy=53, light=58]
+PASS car/light_mag_4/heavy_ammo/key reserve=53 active=htl_arms:heavy_ammo key=key.keyboard.r
+PASS car/light_mag_4/heavy_ammo/reload-start state=EMPTY_RELOAD_FEEDING reloads=1
+PASS car/light_mag_4/heavy_ammo/reload-end before=Balance[mag=0, heavy=53, light=58] after=Balance[mag=30, heavy=23, light=58] total=111 first=htl_arms:heavy_ammo reloads=1 shots=0
+PASS car/light_mag_4/heavy_ammo/client Balance[mag=30, heavy=23, light=58]
+PASS car/rui/heavy_ammo icon=htl_arms:textures/ammo/slot/heavy_ammo.png loaded=30 capacity=30 reserve=23 effect=null
+PASS car/light_mag_4/heavy_ammo/return afterSwitch=Balance[mag=0, heavy=53, light=58] active=htl_arms:light_ammo
+PASS car/install/heavy_mag_4 expectedAllowed=true installed=true consumed=true
+PASS car/heavy_mag_4/light_ammo/before caliber=htl_arms:light_ammo mag=30 balance=Balance[mag=0, heavy=53, light=58]
+PASS car/heavy_mag_4/light_ammo/key reserve=58 active=htl_arms:light_ammo key=key.keyboard.r
+PASS car/heavy_mag_4/light_ammo/reload-start state=EMPTY_RELOAD_FEEDING reloads=1
+PASS car/heavy_mag_4/light_ammo/reload-end before=Balance[mag=0, heavy=53, light=58] after=Balance[mag=30, heavy=53, light=28] total=111 first=htl_arms:light_ammo reloads=1 shots=0
+PASS car/heavy_mag_4/light_ammo/client Balance[mag=30, heavy=53, light=28]
+PASS car/heavy_mag_4/light_ammo/return afterSwitch=Balance[mag=0, heavy=53, light=58] active=htl_arms:heavy_ammo
+PASS car/install/heavy_mag_4 expectedAllowed=true installed=true consumed=true
+PASS car/heavy_mag_4/heavy_ammo/before caliber=htl_arms:heavy_ammo mag=30 balance=Balance[mag=0, heavy=53, light=58]
+PASS car/heavy_mag_4/heavy_ammo/key reserve=53 active=htl_arms:heavy_ammo key=key.keyboard.r
+PASS car/heavy_mag_4/heavy_ammo/reload-start state=EMPTY_RELOAD_FEEDING reloads=1
+PASS car/heavy_mag_4/heavy_ammo/reload-end before=Balance[mag=0, heavy=53, light=58] after=Balance[mag=30, heavy=23, light=58] total=111 first=htl_arms:heavy_ammo reloads=1 shots=0
+PASS car/heavy_mag_4/heavy_ammo/client Balance[mag=30, heavy=23, light=58]
+PASS car/heavy_mag_4/heavy_ammo/return afterSwitch=Balance[mag=0, heavy=53, light=58] active=htl_arms:light_ammo
+PASS car/hip-fov scene=92.34646977965478 model=54.99998474121094
+PASS car/ads/iron zoom=1.213 progress=1.000 scene=76.628 expectedScene=76.628 model=48.000 expectedModel=48.000
+PASS car/install/digital_threat expectedAllowed=true installed=true consumed=true
+PASS car/ads/digital_threat zoom=1.213 progress=1.000 scene=76.628 expectedScene=76.628 model=44.000 expectedModel=44.000
+PASS car/reticle/digital_threat/22FF66 updated all five scoped atlases
+PASS car/reticle/digital_threat/4488FF updated all five scoped atlases
+PASS car/unload/digital_threat itemReturned=true
+PASS car/install/holo expectedAllowed=true installed=true consumed=true
+PASS car/ads/holo zoom=1.213 progress=1.000 scene=76.628 expectedScene=76.628 model=42.000 expectedModel=42.000
+PASS car/reticle/holo/22FF66 updated all five scoped atlases
+PASS car/reticle/holo/4488FF updated all five scoped atlases
+PASS car/unload/holo itemReturned=true
+PASS car/install/variable_holo expectedAllowed=true installed=true consumed=true
+PASS car/ads/variable_holo_1x zoom=1.213 progress=1.000 scene=76.628 expectedScene=76.628 model=44.000 expectedModel=44.000
+PASS car/reticle/variable_holo_1x/22FF66 updated all five scoped atlases
+PASS car/reticle/variable_holo_1x/4488FF updated all five scoped atlases
+PASS car/zoom-key TACZ zoom key while aiming
+PASS car/ads/variable_holo_2x zoom=2.000 progress=1.000 scene=46.671 expectedScene=46.671 model=34.000 expectedModel=34.000
+PASS car/reticle/variable_holo_2x/22FF66 updated all five scoped atlases
+PASS car/reticle/variable_holo_2x/4488FF updated all five scoped atlases
+PASS car/zoom-key-back TACZ zoom key while aiming
+PASS car/zoom-back-1x zoom=1.213 scene=76.628 model=44.000
+PASS car/unload/variable_holo itemReturned=true
+PASS car/install/hcog_bruiser expectedAllowed=true installed=true consumed=true
+PASS car/ads/hcog_bruiser zoom=2.000 progress=1.000 scene=46.671 expectedScene=46.671 model=36.000 expectedModel=36.000
+PASS car/reticle/hcog_bruiser/22FF66 updated all five scoped atlases
+PASS car/reticle/hcog_bruiser/4488FF updated all five scoped atlases
+PASS car/unload/hcog_bruiser itemReturned=true
+PASS car/install/hcog_classic expectedAllowed=true installed=true consumed=true
+PASS car/ads/hcog_classic zoom=1.213 progress=1.000 scene=76.628 expectedScene=76.628 model=48.000 expectedModel=48.000
+PASS car/reticle/hcog_classic/22FF66 updated all five scoped atlases
+PASS car/reticle/hcog_classic/4488FF updated all five scoped atlases
+PASS car/unload/hcog_classic itemReturned=true
+PASS car/auto-fire/standing fired=16 in 20 ticks (930 RPM ≈ 15) mode=AUTO coolingTicks={true=20} dummy=false
+PASS car/auto-fire/moving fired=16 in 20 ticks (930 RPM ≈ 15) mode=AUTO coolingTicks={true=20} dummy=false
+PASS car_form_1/nbt override=0 savedKills=37
+PASS car_form_1/fp display=htl_arms:htl_skin/mythic/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage1.png expectedBody=level01 ammoCounterRendered=true controller=LuaAnimationStateMachine idleLayers=[fx_meshes/car/receiver_channel, fx_meshes/car/receiver_light, fx_meshes/car/receiver_filaments, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/iris_signal, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura]
+PASS car_form_1/tp third-person receiver light rendered
+PASS car_form_6/nbt override=5 savedKills=37
+PASS car_form_6/fp display=htl_arms:htl_skin/mythic_base_rt01/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage3.png expectedBody=level01 ammoCounterRendered=true controller=LuaAnimationStateMachine idleLayers=[fx_meshes/car/receiver_channel, fx_meshes/car/receiver_light, fx_meshes/car/receiver_filaments, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/iris_signal, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura]
+PASS car_form_6/tp third-person receiver light rendered
+PASS car_form_7/nbt override=6 savedKills=37
+PASS car_form_7/fp display=htl_arms:htl_skin/mythic_base_rt02/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage4.png expectedBody=level01 ammoCounterRendered=true controller=LuaAnimationStateMachine idleLayers=[fx_meshes/car/receiver_channel, fx_meshes/car/receiver_light, fx_meshes/car/receiver_filaments, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/iris_signal, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura]
+PASS car_form_7/tp third-person receiver light rendered
+PASS car_form_8/nbt override=7 savedKills=37
+PASS car_form_8/fp display=htl_arms:htl_skin/mythic_base_rt03/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage5.png expectedBody=level01 ammoCounterRendered=true controller=LuaAnimationStateMachine idleLayers=[fx_meshes/car/receiver_channel, fx_meshes/car/receiver_light, fx_meshes/car/receiver_filaments, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/iris_signal, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura]
+PASS car_form_8/tp third-person receiver light rendered
+PASS car_form_2/nbt override=1 savedKills=37
+PASS car_form_2/fp display=htl_arms:htl_skin/mythic_evolved/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage2.png expectedBody=level02 ammoCounterRendered=true controller=LuaAnimationStateMachine idleLayers=[fx_meshes/car/receiver_channel, fx_meshes/car/receiver_light, fx_meshes/car/receiver_filaments, fx_meshes/car/iris_signal, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/relic, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/mag_crystal, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow]
+PASS car_form_2/tp third-person receiver light rendered
+PASS car_form_2/visual/inspect_variant controller playback count=1
+PASS car_form_3/nbt override=2 savedKills=37
+PASS car_form_3/fp display=htl_arms:htl_skin/mythic_rt01/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage3.png expectedBody=level02 ammoCounterRendered=true controller=LuaAnimationStateMachine idleLayers=[fx_meshes/car/receiver_channel, fx_meshes/car/receiver_light, fx_meshes/car/receiver_filaments, fx_meshes/car/iris_signal, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/relic, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/mag_crystal, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow]
+PASS car_form_3/tp third-person receiver light rendered
+PASS car_form_4/nbt override=3 savedKills=37
+PASS car_form_4/fp display=htl_arms:htl_skin/mythic_rt02/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage4.png expectedBody=level02 ammoCounterRendered=true controller=LuaAnimationStateMachine idleLayers=[fx_meshes/car/receiver_channel, fx_meshes/car/receiver_light, fx_meshes/car/receiver_filaments, fx_meshes/car/iris_signal, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/relic, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/mag_crystal, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow]
+PASS car_form_4/tp third-person receiver light rendered
+PASS car_form_5/nbt override=4 savedKills=37
+PASS car_form_5/fp display=htl_arms:htl_skin/mythic_rt03/htl_arms/car texture=htl_arms:textures/gun/uv/mythic_stage5.png expectedBody=level02 ammoCounterRendered=true controller=LuaAnimationStateMachine idleLayers=[fx_meshes/car/receiver_channel, fx_meshes/car/receiver_light, fx_meshes/car/receiver_filaments, fx_meshes/car/iris_signal, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/relic, fx_meshes/car/iris_aura, fx_meshes/car/iris_aura, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/wing_glint, fx_meshes/car/mag_crystal, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow, fx_meshes/car/mag_well_flow]
+PASS car_form_5/tp third-person receiver light rendered
+PASS car/visual/fixed finish is independent of kills
+PASS car/visual/aim_start controller playback count=1
+PASS car/visual/aim_end controller playback count=1
+PASS car/visual/reload_caliber controller playback count=1
+PASS car/visual/reactive_kill controller playback count=1
+PASS car/visual/kill_fp_world first-person kill beam rendered, no knockdown meshes at the target
+PASS car/visual/kill_tp third-person kill core rendered
+PASS car/visual/front_laser laserInstalled=true barrelBlocked=true
+PASS car/visual/front_laser_model modelLoaded=true
+PASS car/visual/front_barrel_sq barrel3Installed=true laserBlocked=true
+PASS car/visual/front_barrel_sq_model modelLoaded=true
+PASS car/visual/front_barrel_rd barrel4Installed=true laserBlocked=true
+PASS car/visual/front_barrel_rd_model modelLoaded=true

@@ -1,42 +1,51 @@
-# HTL C.A.R. for TaCZ
+<img align="right" width="120" src="gallery/s30/predator.png" alt="赛季猎标">
 
-Minecraft Java 1.20.1 · Forge · C.A.R. 地面版与空投版 · V3 实机测试版
+# Apex Legends Arsenal
 
-[**下载完整安装包**](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/HTL-CAR-V3-MC1.20.1-Forge.zip)　[**观看射击演示**](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/CAR-v3-shot-review.mp4)　[全部测试截图](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/HTL-CAR-V3-screenshots.zip)　[发布页](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-sight-v3)
+为 TaCZ 制作的《Apex 英雄》武器与标志性皮肤系列。当前收录 C.A.R. 冲锋枪、原皮与八款独立皮肤。
 
-![进化形态第一人称实机画面](gallery/evolved.png)
+**[下载完整安装包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-s30/Apex-Legends-Arsenal-MC1.20.1.zip)** · [实机视频](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-s30/Arsenal-S30-gameplay.mp4) · [离线对照页与截图](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-s30/Arsenal-S30-review.zip) · [动态猎标](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-s30/S30-Predator.png)
+
+![原皮 C.A.R.](gallery/s30/factory.png)
 
 ## 安装
 
-测试环境为 Minecraft 1.20.1、Forge 47.4.23、TaCZ 1.2.0-hotfix2 和 TaCZ Mesh Loader 0.3.0。请先安装上述前置。前置、启动器及游戏本身均需另备。
+测试环境为 Minecraft Java 1.20.1、Forge 47.4.23、TaCZ 1.2.0-hotfix2 和 TaCZ Mesh Loader 0.3.0。请另行安装这些依赖。
 
-1. 退出游戏。更新前备份旧版 `mods/htltacz-*.jar` 与 `tacz/htl_arms/`，把旧版移出实例。
-2. 将 [HTL-CAR-V3-MC1.20.1-Forge.zip](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/HTL-CAR-V3-MC1.20.1-Forge.zip) 解压到当前游戏实例目录。开启版本隔离时，请选择已经有 `mods` 文件夹的版本目录。
-3. 确认存在 `mods/htltacz-0.1.0.jar` 与 `tacz/htl_arms/gunpack.meta.json`，启动后在创造模式查找 C.A.R.。
+1. 退出游戏。升级时备份并移走实例目录中的旧版 `mods/htltacz-*.jar`、`mods/arsenalcore-*.jar` 和 `tacz/htl_arms/`。不要直接覆盖旧枪包。
+2. 将完整安装包解压到当前实例根目录，确认其中包含 `mods/htltacz-0.1.0.jar`、`mods/arsenalcore-0.1.0.jar` 与 `tacz/htl_arms/gunpack.meta.json`。
+3. 进入创造模式搜索 C.A.R.。服主和玩家应使用相同版本。回退时一起移出新版的两个模组和枪包，再恢复配套备份。
 
-完整包已经包含 JAR。单独下载 [JAR](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/htltacz-0.1.0.jar) 不含枪包资源。GitHub 自动生成的 Source code 压缩包仅包含本仓库的说明、预览和校验文件。
+本仓库提供发布说明、实机预览和校验记录。请从 [Release](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-s30) 下载完整包。GitHub 自动生成的 Source code 压缩包不含游戏模组。
 
-## V3 实测
+## 武器与皮肤
 
-调整了七种瞄具状态下准点与镜框的相对位置、镜框弹量条、射击时枪身与准心的跟随，以及点射和连发的声音衔接。B 键切换轻重弹药，N 键切换适用的即用配件弹效。
-
-| 开镜与弹量 | 低弹量 |
+| 普通神话 | 进化神话 |
 |---|---|
-| ![开镜](gallery/digital.png) | ![低弹量](gallery/low.png) |
-| **改装** | **检视** |
-| ![改装](gallery/refit.png) | ![检视](gallery/inspect.png) |
+| ![普通神话](gallery/s30/mythic.png) | ![进化神话](gallery/s30/evolved.png) |
+| **物品栏** | **进化检视** |
+| ![测试背包](gallery/s30/inventory.png) | ![检视](gallery/s30/inspect.png) |
+| **开镜** | **击杀特效** |
+| ![经典瞄具](gallery/s30/ads.png) | ![击杀](gallery/s30/kill.png) |
 
-[查看七组瞄具对照大图](gallery/comparison.png) · [下载 152 张游戏截图和 1 张对照图](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/HTL-CAR-V3-screenshots.zip)
+- 默认原皮。普通神话和进化神话各有原色、赤红、鎏金、紫晶四件。两种形态分别绑定模型、动作、特效和音效，普通神话已恢复眼球转动与瞳孔变化。
+- 电槌和加速器共用即用配件槽，皮肤独立安装。旧空投版会迁移到同一把枪。使用 TaCZ 的开火模式键切换电槌弹效。
+- 默认 B 选择轻型或重型弹药，每组 60 发。按 R 换弹，装有电槌时可从另一弹种补足弹匣。紫色弹匣容量 30 发。
+- [Arsenal Core](ARSENAL-CORE.md) 提供装卸、粒子、动画贴图和分层声音支持。请保留两个 JAR，主模组的注册 ID 沿用 htltacz。
 
-| 视频 | 时长 | 内容 |
-|---|---:|---|
-| [射击演示](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/CAR-v3-shot-review.mp4) | 27 秒 | 实机画面，按射击事件重建枪声，试听振幅为 2% |
-| [瞄具切换](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/optics.mp4) | 20 秒 | 七种瞄具状态，静音 |
-| [普通形态](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/refit.mp4) | 27 秒 | 改装、横移点射、连发、空仓与换弹，静音 |
-| [进化形态](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-sight-v3/receiver.mp4) | 49 秒 | 检视、射击、换弹与动作过渡，静音 |
+## 实测与限制
 
-单机 1600 × 900 自动测试通过 263 项，失败 0 项。瞄准跟随依据客户端弹丸生成方向，远距离弹着和联机延迟尚未验证。变倍镜占屏比例、进化换弹收尾的短暂横滚和快速点射的首发音效判定仍有改进空间。
+[254 项单机检查](TESTS-S30.txt)全部通过。视频为隔离实例实录，约 51 秒，1600 × 900、30 fps，音轨振幅降至录音的 2%。[对照包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-s30/Arsenal-S30-review.zip)含 74 张新版截图、1 张修复前对照图及 6 段实机录音。解压后打开 index.html 选择配色、视角或查看音频包络、频段能量及频谱。播放器默认音量 2%。
 
-[校验所有发布附件的 SHA-256](SHA256SUMS.txt)
+同一测试世界总音量 20%、玩家音量 100%，取每段开火起音后 680 毫秒测量。
 
-本项目为非官方玩家作品，与 EA、Respawn、Mojang、Microsoft 及 TaCZ 团队无隶属关系。相关名称、商标与第三方素材归各自权利人所有。
+| 项目 | 原皮 | 神话 | 进化神话 | UMP45 | MP5A5 | UZI |
+|---|---:|---:|---:|---:|---:|---:|
+| 响度（LUFS） | −22.9 | −22.4 | −22.6 | −22.2 | −22.4 | −22.5 |
+| 真峰值（dBTP） | −15.0 | −13.2 | −14.1 | −12.4 | −12.2 | −13.9 |
+
+猎标按参考图重绘，由七条 RUI 曲线驱动。枪声为分轨重混，开火保护仅覆盖本模组本地第一人称。多人联机、其他音效叠加和不同设备的输出尚未全面验证。
+
+[附件校验值](SHA256SUMS.txt) · [上一版 V3](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-sight-v3)
+
+非官方玩家作品。相关商标与第三方素材归各自权利人所有。本项目与 EA、Respawn、Mojang、Microsoft 及 TaCZ 团队无隶属关系。
