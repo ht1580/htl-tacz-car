@@ -1,2 +1,2 @@
-bcff03b5f063b737744fb77cbb2d6d3681f4acd1bc0503a7ef72772865714091  Apex-Legends-Arsenal-Front-RUI-MC1.20.1.zip
-0775abf622ee7c15766c0fdbd0b0b19596a78943e5da0878740a8cb7e1fbd039  Arsenal-Front-RUI-review.zip
+609894ca76bfafd8a0443701e85b88808a1c0cf8d329a7e53a78533923ca0bac  Apex-Legends-Arsenal-Stability-MC1.20.1.zip
+66815e79ccdc34d00e78ff30de2abac7d0001e412bea3a47755db439c98289db  Arsenal-Stability-review.zip
