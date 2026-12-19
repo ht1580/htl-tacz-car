@@ -1,4 +1,2 @@
-41e8fda64083f4446f174a3c302a4f7b57fb9ecd2e473037ef1325da2e0ae69a  Apex-Legends-Arsenal-MC1.20.1.zip
-5d0f51b006752d51a9b781a2714fb39e88a3df0f796e192b79271ec83f690142  Arsenal-S30-gameplay.mp4
-36393d25d2690f6930ccabacb524ab47ec3fbf2ac1471f406f4b3f0415d1bea3  Arsenal-S30-review.zip
-9d397a4f10c05363c875ff39b334afb870d0a553b083bf0073355da06e811d24  S30-Predator.png
+bcff03b5f063b737744fb77cbb2d6d3681f4acd1bc0503a7ef72772865714091  Apex-Legends-Arsenal-Front-RUI-MC1.20.1.zip
+0775abf622ee7c15766c0fdbd0b0b19596a78943e5da0878740a8cb7e1fbd039  Arsenal-Front-RUI-review.zip
