@@ -4,7 +4,37 @@
 
 为 TaCZ 制作的《Apex 英雄》武器和标志性皮肤系列。当前收录 **复仇女神连发突击步枪、VK-47 平行步枪、C.A.R. 冲锋枪和 19 件皮肤**，以及即用配件、常规配件和能量、轻型、重型弹药。
 
-## 前置与下载
+## NeoForge 1.21.1
+
+**[本体和声音前置](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.1-arsenal-acoustics-neo121) · [Arsenal Core](https://github.com/ht1580/arsenal-core/releases/tag/v0.1.1-neoforge-1.21.1)**　单机使用客户端安装方式。两个前置都是独立 JAR，**不在本体 ZIP 中**。不要下载 GitHub 自动生成的 Source code。
+
+| 下载（点击组件名） | 安装位置 | 依赖与用途 |
+|---|---|---|
+| [64 位 Java 21](https://adoptium.net/temurin/releases/?version=21) · [Minecraft Java 1.21.1](https://www.minecraft.net/en-us/download) | 双端运行环境 | 启动器已有对应 Java 无需另装 |
+| [NeoForge 21.1.268](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar) | 双端，安装到 1.21.1 | 依赖上行环境，安装器不放进 mods |
+| [TaCZ 1.2.0-hotfix2](https://modrinth.com/mod/timeless-and-classics-zero/version/ynVt8gti) | 双端 mods | 选择 NeoForge 版；下列组件均使用该版游戏与加载器 |
+| [Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) | 双端 mods | 需要 TaCZ，提供公共逻辑。不要替换成 Forge 0.1.0 |
+| [Arsenal Acoustics 0.1.0](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.1-arsenal-acoustics-neo121/Arsenal-Acoustics-0.1.0-mc1.21.1-neoforge.jar) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
+| [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/br1MuS1v) | 客户端 mods | 依赖 TaCZ，枪模显示必需 |
+| **[Apex Legends Arsenal 0.1.1 ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.1-arsenal-acoustics-neo121/Apex-Legends-Arsenal-0.1.1-NeoForge-1.21.1.zip)** | 双端解压到实例根目录 | 需要 TaCZ、Core；客户端还需 Acoustics 和 Mesh Loader |
+| [Cloth Config 15.0.166](https://modrinth.com/mod/cloth-config/version/hKRoaPL6) | 客户端 mods，可选 | NeoForge 版。用于 TaCZ 设置界面，包括枪声强度与开镜准心颜色 |
+| TaCZ 内置库 | 无需另装 | BCEL 6.6.1、Commons Math 3.6.1、LuaJ Core/JSE 3.0.8-figura、Simple Bedrock Model 2.6.4 |
+
+退出游戏并备份。更新时移走旧版主模组、重复前置和旧的 `tacz/htl_arms/`，不要删除其他枪包。ZIP 解压后应直接看到 `mods/Apex-Legends-Arsenal-0.1.1+mc1.21.1-neoforge.jar` 与 `tacz/htl_arms/`。不要把整个 ZIP 丢进 mods，也不要混用 Forge 1.20.1 文件。
+
+### 复仇女神与声音
+
+- 复仇女神使用蓝白能量弹迹与短促枪口闪光。充能光跟随五组磁环和六对磁扣，满充开火单独驱动磁扣动作。移除旧的悬空直线效果。
+- Arsenal Acoustics 复用游戏的声音缓存。复仇女神按真实射击回调播放四发节奏，区别冷枪、满充、残弹与环境尾音；切枪时停止持续声。C.A.R. 和平行步枪接入持续开火声处理。
+- **TaCZ 设置 → 音效 → 枪声强度**：0–200%，默认 100%。控制开火声，不是总音量。也可退出游戏后修改 `config/arsenal_acoustics-client.toml` 的 `gunfirePercent`。其他枪包自建的声音引擎不在控制范围。
+- 枪包使用预处理的 TaCZ Ogg。Acoustics 负责游戏内播放，不是直接读取 Apex 的 .mbnk / .mstr 的解码器。
+
+---
+
+## Forge 1.20.1
+
+以下为旧版 Forge 的安装说明与历史演示，不能用于 NeoForge。
+
 
 **已有 Minecraft Java 1.20.1 和 Forge 的玩家**：单机或联机客户端再下载 **TaCZ、Arsenal Core、TaCZ Mesh Loader 和本体 ZIP**。独立服务端跳过 Mesh Loader。下面按安装顺序列出测试版本，点击组件名下载。
 
