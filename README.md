@@ -4,32 +4,35 @@
 
 为 TaCZ 制作的《Apex 英雄》武器和标志性皮肤系列。当前收录 **复仇女神连发突击步枪、VK-47 平行步枪、C.A.R. 冲锋枪和 19 件皮肤**，以及即用配件、常规配件和能量、轻型、重型弹药。
 
-## 下载 · Nemesis RUI
+## 前置与下载
 
-| 需要的文件 | 下载 | 放在哪里 |
-|---|---|---|
-| 武器本体和专属枪包 | **[Apex Legends Arsenal · ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-nemesis-rui/Apex-Legends-Arsenal-Nemesis-RUI-MC1.20.1.zip)** | 解压到实例根目录 |
-| 必装前置 | **[Arsenal Core 0.1.0 · JAR](https://github.com/ht1580/arsenal-core/releases/download/v0.1.0/arsenalcore-0.1.0.jar)** | 不解压，放到 `mods/` |
+**已有 Minecraft Java 1.20.1 和 Forge 的玩家**：单机或联机客户端再下载 **TaCZ、Arsenal Core、TaCZ Mesh Loader 和本体 ZIP**。独立服务端跳过 Mesh Loader。下面按安装顺序列出测试版本，点击组件名下载。
 
-**两个文件分开下载。** 本页最新 ZIP 不含 Core。从 Kinetic 升级时，保留原有的 Core 0.1.0 即可。不要下载 GitHub 自动生成的 Source code 压缩包。
+| 类型 | 组件与下载 | 安装位置 | 还需要什么 / 用途 |
+|---|---|---|---|
+| 运行环境 | [Minecraft Java 1.20.1](https://www.minecraft.net/en-us/download) | 客户端、服务端 | 在启动器选 Java 版 1.20.1，不是基岩版 |
+| 运行环境 | 64 位 Java：[17](https://adoptium.net/temurin/releases/?version=17) / [21](https://adoptium.net/temurin/releases/?version=21) | 启动器或服务端运行环境 | Forge 1.20.1 的 Java 基线为 17，本次实测 21。已有合适运行时无需另装 |
+| 必装 | [Forge 47.4.32](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) | 双端，安装到 1.20.1 实例 | 依赖上述游戏与 Java。选 Installer，不放进 `mods/` |
+| 必装 | [TaCZ 1.2.0-hotfix2](https://modrinth.com/mod/timeless-and-classics-zero/version/AZ6eoM0j) | 双端 `mods/` | 依赖 Forge；下载 Forge 运行版 JAR，不选 sources |
+| 必装 | [Arsenal Core 0.1.0](https://github.com/ht1580/arsenal-core/releases/download/v0.1.0/arsenalcore-0.1.0.jar) | 双端 `mods/` | 依赖 Forge 和 TaCZ。独立前置，ZIP 不含，已有同版只留一份 |
+| 模型必装 | [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/qUJpc38c) | 仅客户端 `mods/` | 依赖 Forge 和 TaCZ；用于显示网格枪模，Core 单独运行不需要它 |
+| **武器本体** | **[Apex Legends Arsenal · Nemesis RUI ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-nemesis-rui/Apex-Legends-Arsenal-Nemesis-RUI-MC1.20.1.zip)** | 双端解压到实例根目录 | 依赖 Forge、TaCZ、Core；客户端另装上行模型加载器。含主模组 JAR 和 `tacz/htl_arms/` |
+| 可选 | [Cloth Config 11.1.165 Forge](https://modrinth.com/mod/cloth-config/version/XDxq18VI) | 客户端 `mods/` | 依赖 Forge；用于 TaCZ 设置页及开镜准心颜色设置 |
+| 可选 | [TaCZ Fixes 3.4.2 Forge](https://modrinth.com/mod/tacz-fixes/version/bZq6o5T8) | 选用时双端 `mods/` | 依赖 Forge 47.4.0 或更高版本、TaCZ 和内置的 `tacz_charms`；用于材质、预设等联动 |
+| 可选兼容 | [Chamber Clarity 4.0.0](https://modrinth.com/mod/tacz-chamber-clarity/version/vQTc8Vli) | 仅客户端 `mods/` | 依赖 Forge 和 TaCZ；已装时处理 C.A.R. 重复余弹提示 |
+| 可选兼容 | [TaCZ Addon 1.2.0-hotfix2](https://modrinth.com/mod/taczaddon/version/11X6EguI) | 选用时双端 `mods/` | 依赖 Forge 和 TaCZ；已装时兼容换弹打断逻辑 |
+| 本地可选 | Apex FOV MDH 1.0.0 | 仅客户端，未找到公开下载页 | 依赖 Forge；分倍率灵敏度联动还需 TaCZ，设置页另需 Cloth Config。不影响基础安装 |
+| 已内置 | Simple Bedrock Model 2.6.3、MAE 1.1.4、MixinExtras 0.3.6、LuaJ Core/JSE 3.0.8、Commons Math 3.6.1、BCEL 6.6.1 | 随 TaCZ 提供 | 包括嵌套库，不另下载、不解包 |
+| 已内置 | `tacz_charms` 1.1.1 | 随 TaCZ Fixes 3.4.2 提供 | 依赖 Forge 和 TaCZ；不要为此重复安装饰品模组 |
 
-[本版发布说明、校验值](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-nemesis-rui) · [Arsenal Core 独立主页](https://github.com/ht1580/arsenal-core)
+双端指联机客户端与服务端；单机按客户端安装一份即可。除了武器 ZIP，模组 JAR 都不要解压。Axle、轮盘和滚轮绑定不属于武器包前置。
 
-## 安装前置 · Minecraft Java 1.20.1
-
-| 组件 | 位置和版本 | 获取 |
-|---|---|---|
-| Forge | 客户端及服务端，本次测试 47.4.32 | [Forge 1.20.1](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) |
-| Timeless and Classics Zero (TaCZ) | 双端 `mods/`，1.2.0-hotfix2 | [TaCZ 文件页](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero/files/10115732) |
-| [Arsenal Core 0.1.0](https://github.com/ht1580/arsenal-core) | 双端 `mods/`，必装，只留一份 | [直接下载 arsenalcore-0.1.0.jar](https://github.com/ht1580/arsenal-core/releases/download/v0.1.0/arsenalcore-0.1.0.jar)，与 Stability 版内的 Core 相同 |
-| TaCZ Mesh Loader | 客户端 `mods/`，0.3.0，显示网格模型所需 | [Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/0.3.0) |
-
-**按需安装，不随包提供：** Cloth Config 11.1.165 Forge 用于 TaCZ 设置页；分倍率灵敏度联动还需要 Apex FOV MDH (`apexfovmdh` 1.0.0)。TaCZ Fixes 3.4.2 提供相应材质和预设兼容，光影效果还取决于光影包。未安装这些可选组件时，不应预期对应联动。Axle 身法和滚轮按键不是这个武器包的功能。
+[本版说明与校验值](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-nemesis-rui) · [Arsenal Core 独立主页](https://github.com/ht1580/arsenal-core)
 
 ## 安装或升级
 
 1. 退出游戏、停服并备份。将旧 `htltacz-*.jar` 或 `Apex-Legends-Arsenal-*.jar` 移出 `mods/`，将旧 `tacz/htl_arms/` 移到实例外；不要覆盖混装。保留其他枪包和一份正确的 Core。
-2. 把上表中的武器 ZIP 解压到**实例根目录**，确认 `mods/Apex-Legends-Arsenal-0.1.0.jar` 和 `tacz/htl_arms/gunpack.meta.json` 都存在。不要把 ZIP 整个放进 mods。双端使用同一版主模组和枪包。
+2. 把上表中的武器 ZIP（不是 GitHub 自动生成的 Source code 压缩包） 解压到**实例根目录**，确认 `mods/Apex-Legends-Arsenal-0.1.0.jar` 和 `tacz/htl_arms/gunpack.meta.json` 都存在。不要把 ZIP 整个放进 mods。双端使用同一版主模组和枪包。
 3. 启动后找创造模式的猎标页，检查复仇女神、能量弹药和涡轮增压器。即使 JAR 文件名与旧版相同，也要同时更换 JAR 和枪包。兼容存档的模组 ID 仍为 `htltacz`，版本字段沿用 0.1.0，以标签和校验值区分。
 
 ## Nemesis RUI 更新
