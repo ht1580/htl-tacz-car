@@ -2,18 +2,18 @@
 
 # Apex Legends Arsenal
 
-为 TaCZ 制作的《Apex 英雄》武器和标志性皮肤系列。当前收录 **VK-47 平行步枪、C.A.R. 冲锋枪、17 件皮肤**，以及即用配件、常规配件和轻重弹药。
+为 TaCZ 制作的《Apex 英雄》武器和标志性皮肤系列。当前收录 **复仇女神连发突击步枪、VK-47 平行步枪、C.A.R. 冲锋枪和 19 件皮肤**，以及即用配件、常规配件和能量、轻型、重型弹药。
 
-## 下载 · Kinetic
+## 下载 · Nemesis RUI
 
 | 需要的文件 | 下载 | 放在哪里 |
 |---|---|---|
-| 武器本体和专属枪包 | **[Apex Legends Arsenal · ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-kinetic/Apex-Legends-Arsenal-Kinetic-MC1.20.1.zip)** | 解压到实例根目录 |
+| 武器本体和专属枪包 | **[Apex Legends Arsenal · ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-nemesis-rui/Apex-Legends-Arsenal-Nemesis-RUI-MC1.20.1.zip)** | 解压到实例根目录 |
 | 必装前置 | **[Arsenal Core 0.1.0 · JAR](https://github.com/ht1580/arsenal-core/releases/download/v0.1.0/arsenalcore-0.1.0.jar)** | 不解压，放到 `mods/` |
 
-**两个文件分开下载。** 本页最新 ZIP 不含 Core。已装 Stability 同版 Core 的玩家保留一份即可。不要下载 GitHub 自动生成的 Source code 压缩包。
+**两个文件分开下载。** 本页最新 ZIP 不含 Core。从 Kinetic 升级时，保留原有的 Core 0.1.0 即可。不要下载 GitHub 自动生成的 Source code 压缩包。
 
-[本版发布说明、校验值](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-kinetic) · [Arsenal Core 独立主页](https://github.com/ht1580/arsenal-core)
+[本版发布说明、校验值](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-nemesis-rui) · [Arsenal Core 独立主页](https://github.com/ht1580/arsenal-core)
 
 ## 安装前置 · Minecraft Java 1.20.1
 
@@ -30,9 +30,19 @@
 
 1. 退出游戏、停服并备份。将旧 `htltacz-*.jar` 或 `Apex-Legends-Arsenal-*.jar` 移出 `mods/`，将旧 `tacz/htl_arms/` 移到实例外；不要覆盖混装。保留其他枪包和一份正确的 Core。
 2. 把上表中的武器 ZIP 解压到**实例根目录**，确认 `mods/Apex-Legends-Arsenal-0.1.0.jar` 和 `tacz/htl_arms/gunpack.meta.json` 都存在。不要把 ZIP 整个放进 mods。双端使用同一版主模组和枪包。
-3. 启动后找创造模式的猎标页，检查平行步枪、C.A.R. 和皮肤。兼容存档的模组 ID 仍为 `htltacz`，版本字段沿用 0.1.0，以标签和校验值区分。
+3. 启动后找创造模式的猎标页，检查复仇女神、能量弹药和涡轮增压器。即使 JAR 文件名与旧版相同，也要同时更换 JAR 和枪包。兼容存档的模组 ID 仍为 `htltacz`，版本字段沿用 0.1.0，以标签和校验值区分。
 
-## Kinetic 更新
+## Nemesis RUI 更新
+
+- **复仇女神**使用能量弹药（每组 60 发）。点按四连发，按住连续点射。普通状态 24 发充满，装上涡轮增压器后 8 发充满。涡轮装在即用配件槽，可与「光芒绽放」或「粉碎核心」皮肤同时使用。
+- **枪身弹药屏**覆盖原皮和两款进化皮。上条显示弹匣余量，下条显示充能；剩余不超过 20% 时转橙，空仓显示红色 0。外接瞄具保留枪身屏幕和镜内读数，高倍率下枪身可能在视野外。
+- **四连发逐发更新**：枪身、镜框与右下角 HUD 共用读数。显示补偿不修改实际弹量，切枪后不会沿用上一把枪的数字。
+
+隔离客户端与内置服务器的两轮弹药屏检查共记录 63 张截图，覆盖三种外观、六类瞄具、32 发连续射空再换满、显示开关和切枪对照。未验证独立服务器、高延迟联机、最小依赖组合及所有光影和分辨率。
+
+[安装包 SHA-256](SHA256SUMS.txt) · [上版 Kinetic](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-kinetic)
+
+## 沿用的 Kinetic 功能
 
 - C.A.R. 神话和进化神话皮肤在开镜击杀时收回眼部组件，保留眼球、羽翼和击杀反应。腰射仍显示完整动作。
 - 平行和 C.A.R. 高速转向时，开镜准心和枪模按当前帧的后座方向一起移动，不再追上一发弹丸。
@@ -41,15 +51,15 @@
 
 ## 本版内容
 
-- 平行步枪与 C.A.R.、17 件皮肤、专属配件、轻型与重型弹药。平行机瞄区分宽窄照门；C.A.R. 装镜隐藏机瞄计数器。准心配色只改开镜。
+- 平行机瞄区分宽窄照门；C.A.R. 装镜隐藏机瞄计数器。准心配色只改开镜。
 - 腰射中心跟随后座，不跟随机散布；换弹保留腰射准心，按住瞄准时在换弹结束后恢复开镜。
 - 连射分层、低弹提示和本包武器共用的击杀确认音；皮肤反应音另算，不接管其他 TaCZ 武器。
 
-隔离客户端检查了平行十款外观，五组击杀确认及 UMP45 对照。测试环境包含可选模组；未单独验证最小依赖组合和独立多人服务器。
+下方 C.A.R. 截图、视频与音频测量来自历史版本，不是本版复仇女神的验收素材。
 
 ### 常见问题
 
-- **仍然只有旧版 C.A.R.？** 确认当前实例加载的主模组只有一份，且同时更新 `tacz/htl_arms/`；旧文件名为 `htltacz-*.jar`，不能留在 `mods/`。
+- **看不到复仇女神或枪身弹药屏？** 确认当前实例加载的主模组只有一份，且同时更新 `tacz/htl_arms/`；旧文件名为 `htltacz-*.jar`，不能留在 `mods/`。
 - **有枪但模型不显示？** 先检查客户端的 Mesh Loader、枪包路径是否多套了一层目录，再看资源加载错误。
 - **没有身法、轮盘或滚轮跳？** 它们不属于武器本体，也不是必装前置。
 

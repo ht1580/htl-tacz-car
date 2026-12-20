@@ -1,3 +1,4 @@
+140baad12b6b643685457aae6ae03bd1da3f0b14148e8d714ec2035a6bd3d731  Apex-Legends-Arsenal-Nemesis-RUI-MC1.20.1.zip
 a3b539cefd786929e222e955b27f953503aaf3f236e73b0967d143f571792081  Apex-Legends-Arsenal-Kinetic-MC1.20.1.zip
 fa2b1b5bf55d5e40ee528d4dd88ed593feb91727f533a5201c2a237b67c78adb  Apex-Legends-Arsenal-Precision-MC1.20.1.zip
 609894ca76bfafd8a0443701e85b88808a1c0cf8d329a7e53a78533923ca0bac  Apex-Legends-Arsenal-Stability-MC1.20.1.zip
