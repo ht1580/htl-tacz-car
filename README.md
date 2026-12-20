@@ -4,16 +4,16 @@
 
 为 TaCZ 制作的《Apex 英雄》武器和标志性皮肤系列。当前收录 **VK-47 平行步枪、C.A.R. 冲锋枪、17 件皮肤**，以及即用配件、常规配件和轻重弹药。
 
-## 下载 · Precision
+## 下载 · Kinetic
 
 | 需要的文件 | 下载 | 放在哪里 |
 |---|---|---|
-| 武器本体和专属枪包 | **[Apex Legends Arsenal · ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-precision/Apex-Legends-Arsenal-Precision-MC1.20.1.zip)** | 解压到实例根目录 |
+| 武器本体和专属枪包 | **[Apex Legends Arsenal · ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-kinetic/Apex-Legends-Arsenal-Kinetic-MC1.20.1.zip)** | 解压到实例根目录 |
 | 必装前置 | **[Arsenal Core 0.1.0 · JAR](https://github.com/ht1580/arsenal-core/releases/download/v0.1.0/arsenalcore-0.1.0.jar)** | 不解压，放到 `mods/` |
 
 **两个文件分开下载。** 本页最新 ZIP 不含 Core。已装 Stability 同版 Core 的玩家保留一份即可。不要下载 GitHub 自动生成的 Source code 压缩包。
 
-[本版发布说明、校验值](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-precision) · [Arsenal Core 独立主页](https://github.com/ht1580/arsenal-core)
+[本版发布说明、校验值](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-kinetic) · [Arsenal Core 独立主页](https://github.com/ht1580/arsenal-core)
 
 ## 安装前置 · Minecraft Java 1.20.1
 
@@ -31,6 +31,13 @@
 1. 退出游戏、停服并备份。将旧 `htltacz-*.jar` 或 `Apex-Legends-Arsenal-*.jar` 移出 `mods/`，将旧 `tacz/htl_arms/` 移到实例外；不要覆盖混装。保留其他枪包和一份正确的 Core。
 2. 把上表中的武器 ZIP 解压到**实例根目录**，确认 `mods/Apex-Legends-Arsenal-0.1.0.jar` 和 `tacz/htl_arms/gunpack.meta.json` 都存在。不要把 ZIP 整个放进 mods。双端使用同一版主模组和枪包。
 3. 启动后找创造模式的猎标页，检查平行步枪、C.A.R. 和皮肤。兼容存档的模组 ID 仍为 `htltacz`，版本字段沿用 0.1.0，以标签和校验值区分。
+
+## Kinetic 更新
+
+- C.A.R. 神话和进化神话皮肤在开镜击杀时收回眼部组件，保留眼球、羽翼和击杀反应。腰射仍显示完整动作。
+- 平行和 C.A.R. 高速转向时，开镜准心和枪模按当前帧的后座方向一起移动，不再追上一发弹丸。
+- 开镜后新按一次疾跑键可切换可变倍率镜；固定镜不切换。请在按键设置中解绑 TaCZ 原变倍键，避免共键重复触发。切换不同瞄具由 TaCZ Fixes 的“切换瞄准镜”负责，按需绑定到 V。此包不覆盖个人键位。
+- 本次 ZIP 仍只含 Arsenal 和枪包。Axle、HTL-Input、Core 与个人配置都不在里面。
 
 ## 本版内容
 
