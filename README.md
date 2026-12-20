@@ -2,34 +2,53 @@
 
 # Apex Legends Arsenal
 
-为 TaCZ 制作的《Apex 英雄》武器与标志性皮肤系列。当前收录 C.A.R. 冲锋枪、原皮与八款独立皮肤。
+为 TaCZ 制作的《Apex 英雄》武器和标志性皮肤系列。当前收录 **VK-47 平行步枪、C.A.R. 冲锋枪、17 件皮肤**，以及即用配件、常规配件和轻重弹药。
 
-**[下载主模组、前置 Core 与枪包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-stability/Apex-Legends-Arsenal-Stability-MC1.20.1.zip)** · [55 张实机对照图与离线页面](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-stability/Arsenal-Stability-review.zip) · [校验值](SHA256SUMS.txt)
+## 下载 · Precision
 
-## 必装前置 · Minecraft Java 1.20.1
-
-**Arsenal Core 是必装前置，已随安装包提供。** Forge、TaCZ 和客户端的 Mesh Loader 需要另装。下表列出实测版本。
-
-| 组件 | 安装位置 | 获取方式 |
+| 需要的文件 | 下载 | 放在哪里 |
 |---|---|---|
-| Forge 47.4.23 | 客户端及服务端的游戏加载器 | [Forge 下载页](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) |
-| TaCZ 1.2.0-hotfix2 | 客户端及服务端的 `mods/` | [CurseForge 下载页](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero/files/10115732) |
-| TaCZ Mesh Loader 0.3.0 | 客户端的 `mods/`，用于显示网格模型 | [Modrinth 下载页](https://modrinth.com/mod/tacz-mesh-loader/version/0.3.0) |
-| Arsenal Core 0.1.0 | 客户端及服务端的 `mods/` | 安装包已含 `arsenalcore-0.1.0.jar`，保留一份即可 |
+| 武器本体和专属枪包 | **[Apex Legends Arsenal · ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-precision/Apex-Legends-Arsenal-Precision-MC1.20.1.zip)** | 解压到实例根目录 |
+| 必装前置 | **[Arsenal Core 0.1.0 · JAR](https://github.com/ht1580/arsenal-core/releases/download/v0.1.0/arsenalcore-0.1.0.jar)** | 不解压，放到 `mods/` |
 
-## 安装与升级
+**两个文件分开下载。** 本页最新 ZIP 不含 Core。已装 Stability 同版 Core 的玩家保留一份即可。不要下载 GitHub 自动生成的 Source code 压缩包。
 
-1. 退出游戏并停服。选中当前实例目录，先备份，再移出旧的 `mods/htltacz-*.jar`、`mods/arsenalcore-*.jar` 和 `tacz/htl_arms/`。保留其他枪包。
-2. 装好表中的外部前置。下载 **Apex-Legends-Arsenal-Stability-MC1.20.1.zip**，解压到实例根目录。GitHub 自动生成的 Source code 压缩包不含模组。
-3. 确认 `mods/htltacz-0.1.0.jar`、`mods/arsenalcore-0.1.0.jar` 和 `tacz/htl_arms/gunpack.meta.json` 都在对应位置。启动后在创造模式搜索 C.A.R.。
+[本版发布说明、校验值](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-precision) · [Arsenal Core 独立主页](https://github.com/ht1580/arsenal-core)
 
-**旧版用户也要替换同名主模组。** 配件协议由 5 升至 6，皮肤协议由 3 升至 4，客户端和服务端应使用同一发布包。需要回退时，一起恢复旧的两个 JAR 和枪包。独立多人服务器尚未实测。
+## 安装前置 · Minecraft Java 1.20.1
+
+| 组件 | 位置和版本 | 获取 |
+|---|---|---|
+| Forge | 客户端及服务端，本次测试 47.4.32 | [Forge 1.20.1](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) |
+| Timeless and Classics Zero (TaCZ) | 双端 `mods/`，1.2.0-hotfix2 | [TaCZ 文件页](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero/files/10115732) |
+| [Arsenal Core 0.1.0](https://github.com/ht1580/arsenal-core) | 双端 `mods/`，必装，只留一份 | [直接下载 arsenalcore-0.1.0.jar](https://github.com/ht1580/arsenal-core/releases/download/v0.1.0/arsenalcore-0.1.0.jar)，与 Stability 版内的 Core 相同 |
+| TaCZ Mesh Loader | 客户端 `mods/`，0.3.0，显示网格模型所需 | [Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/0.3.0) |
+
+**按需安装，不随包提供：** Cloth Config 11.1.165 Forge 用于 TaCZ 设置页；分倍率灵敏度联动还需要 Apex FOV MDH (`apexfovmdh` 1.0.0)。TaCZ Fixes 3.4.2 提供相应材质和预设兼容，光影效果还取决于光影包。未安装这些可选组件时，不应预期对应联动。Axle 身法和滚轮按键不是这个武器包的功能。
+
+## 安装或升级
+
+1. 退出游戏、停服并备份。将旧 `htltacz-*.jar` 或 `Apex-Legends-Arsenal-*.jar` 移出 `mods/`，将旧 `tacz/htl_arms/` 移到实例外；不要覆盖混装。保留其他枪包和一份正确的 Core。
+2. 把上表中的武器 ZIP 解压到**实例根目录**，确认 `mods/Apex-Legends-Arsenal-0.1.0.jar` 和 `tacz/htl_arms/gunpack.meta.json` 都存在。不要把 ZIP 整个放进 mods。双端使用同一版主模组和枪包。
+3. 启动后找创造模式的猎标页，检查平行步枪、C.A.R. 和皮肤。兼容存档的模组 ID 仍为 `htltacz`，版本字段沿用 0.1.0，以标签和校验值区分。
+
+## 本版内容
+
+- 平行步枪与 C.A.R.、17 件皮肤、专属配件、轻型与重型弹药。平行机瞄区分宽窄照门；C.A.R. 装镜隐藏机瞄计数器。准心配色只改开镜。
+- 腰射中心跟随后座，不跟随机散布；换弹保留腰射准心，按住瞄准时在换弹结束后恢复开镜。
+- 连射分层、低弹提示和本包武器共用的击杀确认音；皮肤反应音另算，不接管其他 TaCZ 武器。
+
+隔离客户端检查了平行十款外观，五组击杀确认及 UMP45 对照。测试环境包含可选模组；未单独验证最小依赖组合和独立多人服务器。
+
+### 常见问题
+
+- **仍然只有旧版 C.A.R.？** 确认当前实例加载的主模组只有一份，且同时更新 `tacz/htl_arms/`；旧文件名为 `htltacz-*.jar`，不能留在 `mods/`。
+- **有枪但模型不显示？** 先检查客户端的 Mesh Loader、枪包路径是否多套了一层目录，再看资源加载错误。
+- **没有身法、轮盘或滚轮跳？** 它们不属于武器本体，也不是必装前置。
 
 ## 后座与准心
 
-只有 `htl_arms` 中配置了有效后座表的武器使用本模组后座。旧的 `allGuns` 开关已移除。换到其他 TaCZ 武器时由原武器处理。
-
-C.A.R. 的枪模和准心在同一帧使用同一个瞄准方向。收到弹道数据后，按开火瞬间的偏角修正当前视角，转身时不会一直指向上一发的世界坐标。第一发的弹道消息先于开火事件到达时，短暂保留该样本，避免整串连发错位一发。腰射准心根据本地玩家上一刻的位移计算扩张幅度，避免读取移动历史时偶发的空值。换枪时检查物品身份，防止同一快捷栏位置的另一把枪继承上一把的后座或改装操作。
+仅 `htl_arms` 中有有效后座表的武器使用专属后座。枪模和准心中心跟随后座，腰射随机散布不带偏中心。下蹲和腾空影响腰射范围，开镜重置累积扩散。平行可安装彩弹或加速器，铁砧接收器独立，强化单发模式。
 
 ## 枪口稳定器与激光
 
@@ -40,6 +59,8 @@ C.A.R. 的枪模和准心在同一帧使用同一个瞄准方向。收到弹道�
 - 白、蓝、紫、金均使用同尺寸方管。水平、垂直后座分别计算。金管沿用紫管减后座效果，关闭枪口闪光和动态光，保留烟雾。
 - 使用 TaCZ Fixes 预设时，二选一模式会在拆卸前拒绝冲突的双装组合。TaCZ Fixes 为可选模组。
 
+### C.A.R. 历史画面 · Stability
+
 | 原皮 · 紫色方管与激光 | 进化神话 · 金色方管与激光 |
 |---|---|
 | ![原皮双装](gallery/front/factory.png) | ![进化神话双装](gallery/front/dual.png) |
@@ -48,13 +69,20 @@ C.A.R. 的枪模和准心在同一帧使用同一个瞄准方向。收到弹道�
 
 持枪时在枪身查看弹药。机瞄时读数移到照门，外接瞄具接管后改在镜框显示。开镜过渡期间隐藏重复分划。两种神话形态都有击杀反馈，击杀次数不会将普通神话自动变成进化神话。
 
+<details>
+<summary>历史验证 · Stability 版（非本次测试）</summary>
+
+[历史实机对照包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.0-arsenal-stability/Arsenal-Stability-review.zip) · [历史校验值](SHA256SUMS.txt)
+
 主实例和隔离实例各通过 489 项检查，精简实例通过 115 项。原皮、神话、进化神话各用紫管和金管连发，主实例 60 次开火对应 60 个弹道样本和 60 次 Arsenal 后座。UMP45、MP5A5、UZI 合计 23 次开火，Arsenal 接管 0 次。
 
 在 1600 × 900 的 18 张主实例连发截图中，1× HCOG 红点相对镜框中心的最大水平偏差为 0.5 像素，按镜框两角尖端平均高度和底部横梁估算，最大垂直偏差约 1 像素。测量的是镜内位置，不能据此推断远距离弹着点误差。实机对照包解压后打开 `index.html`，可切换查看 55 张原图及测量记录。
 
 以上测试使用单机内置服务端。完整模组组合出现过 ModernFix 的 BufferBuilder 回收警告，精简实例未复现。采样记录中有 TaCZ Fixes、Xaero 地图和游戏区块渲染的分配调用，尚未确定唯一来源。独立服务器及高延迟联机未验证。
 
-## 武器与皮肤
+</details>
+
+## C.A.R. 武器与皮肤 · 历史截图
 
 | 普通神话 | 进化神话 |
 |---|---|
@@ -68,8 +96,6 @@ C.A.R. 的枪模和准心在同一帧使用同一个瞄准方向。收到弹道�
 - 电槌和加速器共用即用配件槽，皮肤独立安装。旧空投版会迁移到同一把枪。使用 TaCZ 的开火模式键切换电槌弹效。
 - 默认 B 选择轻型或重型弹药，每组 60 发。按 R 换弹，装有电槌时可从另一弹种补足弹匣。紫色弹匣容量 30 发。
 - [Arsenal Core](ARSENAL-CORE.md) 提供装卸、粒子、动画贴图和分层声音支持。请保留两个 JAR，主模组的注册 ID 沿用 htltacz。
-
-## 上一版 S30 实测记录
 
 ## S30 历史测试
 
@@ -86,6 +112,6 @@ C.A.R. 的枪模和准心在同一帧使用同一个瞄准方向。收到弹道�
 
 猎标按参考图重绘，由七条 RUI 曲线驱动。枪声为分轨重混，开火保护仅覆盖本模组本地第一人称。多人联机、其他音效叠加和不同设备的输出尚未全面验证。
 
-[本版发布页](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-stability) · [前端与弹药显示版](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-front-rui) · [S30 版](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-s30) · [早期 V3](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-sight-v3)
+[Stability 版](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-stability) · [前端与弹药显示版](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-front-rui) · [S30 版](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-arsenal-s30) · [早期 V3](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.0-sight-v3)
 
 非官方玩家作品。相关商标与第三方素材归各自权利人所有。本项目与 EA、Respawn、Mojang、Microsoft 及 TaCZ 团队无隶属关系。
