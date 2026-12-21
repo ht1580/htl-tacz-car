@@ -3,3 +3,4 @@ a3b539cefd786929e222e955b27f953503aaf3f236e73b0967d143f571792081  Apex-Legends-A
 fa2b1b5bf55d5e40ee528d4dd88ed593feb91727f533a5201c2a237b67c78adb  Apex-Legends-Arsenal-Precision-MC1.20.1.zip
 609894ca76bfafd8a0443701e85b88808a1c0cf8d329a7e53a78533923ca0bac  Apex-Legends-Arsenal-Stability-MC1.20.1.zip
 66815e79ccdc34d00e78ff30de2abac7d0001e412bea3a47755db439c98289db  Arsenal-Stability-review.zip
+a08a95bdbd5a8a078144ae52f75ff8b382ba79b96a5a7d1dc1b9419beed04ea7  Apex-Legends-Arsenal-0.1.2-NeoForge-1.21.1-All-in-One.zip

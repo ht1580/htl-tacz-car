@@ -6,7 +6,7 @@
 
 ## NeoForge 1.21.1
 
-**[本体和声音前置](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.1-arsenal-acoustics-neo121) · [Arsenal Core](https://github.com/ht1580/arsenal-core/releases/tag/v0.1.1-neoforge-1.21.1)**　单机使用客户端安装方式。两个前置都是独立 JAR，**不在本体 ZIP 中**。不要下载 GitHub 自动生成的 Source code。
+**[下载 0.1.2 一体包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.2-arsenal-neo121/Apex-Legends-Arsenal-0.1.2-NeoForge-1.21.1-All-in-One.zip) · [版本说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.2-arsenal-neo121)**　只下载这一个 ZIP 即可。下表列出全部依赖和来源，不需要逐个重复下载。GitHub 的 Source code 不是安装包。
 
 | 下载（点击组件名） | 安装位置 | 依赖与用途 |
 |---|---|---|
@@ -16,11 +16,26 @@
 | [Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) | 双端 mods | 需要 TaCZ，提供公共逻辑。不要替换成 Forge 0.1.0 |
 | [Arsenal Acoustics 0.1.0](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.1-arsenal-acoustics-neo121/Arsenal-Acoustics-0.1.0-mc1.21.1-neoforge.jar) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
 | [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/br1MuS1v) | 客户端 mods | 依赖 TaCZ，枪模显示必需 |
-| **[Apex Legends Arsenal 0.1.1 ZIP](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.1-arsenal-acoustics-neo121/Apex-Legends-Arsenal-0.1.1-NeoForge-1.21.1.zip)** | 双端解压到实例根目录 | 需要 TaCZ、Core；客户端还需 Acoustics 和 Mesh Loader |
+| **[Apex Legends Arsenal 0.1.2 一体包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.2-arsenal-neo121/Apex-Legends-Arsenal-0.1.2-NeoForge-1.21.1-All-in-One.zip)** | 解压到实例根目录 | 主模组 + 733 份枪包文件；含表内全部模组，不含游戏或加载器 |
 | [Cloth Config 15.0.166](https://modrinth.com/mod/cloth-config/version/hKRoaPL6) | 客户端 mods，可选 | NeoForge 版。用于 TaCZ 设置界面，包括枪声强度与开镜准心颜色 |
 | TaCZ 内置库 | 无需另装 | BCEL 6.6.1、Commons Math 3.6.1、LuaJ Core/JSE 3.0.8-figura、Simple Bedrock Model 2.6.4 |
 
-退出游戏并备份。更新时移走旧版主模组、重复前置和旧的 `tacz/htl_arms/`，不要删除其他枪包。ZIP 解压后应直接看到 `mods/Apex-Legends-Arsenal-0.1.1+mc1.21.1-neoforge.jar` 与 `tacz/htl_arms/`。不要把整个 ZIP 丢进 mods，也不要混用 Forge 1.20.1 文件。
+1. 先装 Minecraft Java 1.21.1、Java 21 和 NeoForge 21.1.268。单机按客户端方式安装。
+2. 退出并备份。移走旧版同名 JAR 和旧的 `tacz/htl_arms/`；保留其它枪包。将 ZIP 的 `mods/` 与 `tacz/` 合并至**实例根目录**。不要把 ZIP 整个塞进 mods，也不要混用 Forge 版。
+3. 客户端共 6 个 JAR。已安装相同组件时只保留一份。专用服务端仅取主模组、Arsenal Core、TaCZ 及 `tacz/htl_arms/`。
+
+SHA-256：`a08a95bdbd5a8a078144ae52f75ff8b382ba79b96a5a7d1dc1b9419beed04ea7`
+
+对应源码：[TaCZ](https://github.com/MCModderAnchor/TACZ/archive/3d994ee93683a0e6f6234bb07b49bd1fb26e26a2.zip) · [TaCZ 源码 JAR](https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2-sources.jar) · [Mesh Loader](https://github.com/VellEagle/TacZMeshLoader/archive/acd6dfeff768bea743229a976d6154983a147ae1.zip) · [Cloth Config](https://github.com/shedaniel/ClothConfig/archive/ac2c6f03f4a4a7886f19421a4bc8c171697c464f.zip)。许可和原作者见 ZIP 内的 `Arsenal-Info/NOTICES.txt`。
+
+### 0.1.2 更新与验证
+
+- 修复低帧连射时客户端提前报火、切枪后残留的开火回调。沿用服务端冷却、弹耗、射速和充能公式。
+- 复仇女神前部机构按充能进度连续运动，进化皮活动翼片和满充开火动作分开。第一人称保留立体声层次、充能液压声和环境尾音。
+- 本包武器修正额外横移倾斜，保留下蹲斜据枪。后座平滑只计水平转动速度。
+- 4:3 画面与分倍镜输入不再由武器包接管。HT FOV、HT Optics、HT Input、速度计和 Axle 均非本包前置，不随武器包安装。
+
+本地 NeoForge 单机实测：复仇女神 16 组、30/60/90/240 FPS 上限，客户端和集成服务端均记录 512 发，128 次连发请求无冷却拒绝；普通第 24 发、涡轮第 8 发满充。另测纯 ZIP 和完整模组实例；未做公网延迟或专用服务端实测。
 
 ### 复仇女神与声音
 
