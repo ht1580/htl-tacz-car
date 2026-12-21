@@ -6,9 +6,9 @@
 
 ## NeoForge 1.21.1
 
-**[下载 0.1.4 完整包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.4-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.4-NeoForge-1.21.1-Full.zip) · [发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.4-arsenal-neo121-full)**　只需一个 ZIP，内含武器 0.1.4、全部模组前置、四个 HT 客户端组件和 Axle 身法适配版。GitHub 自动生成的 Source code 不是安装包。
+**[下载 0.1.5 完整包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.5-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.5-NeoForge-1.21.1-Full.zip) · [发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.5-arsenal-neo121-full)**　只需一个 ZIP，内含武器 0.1.5、全部模组前置、四个 HT 客户端组件和 Axle 身法适配版。GitHub 自动生成的 Source code 不是安装包。
 
-升级先退出并备份，替换旧版武器 JAR 和完整的 `tacz/htl_arms`。不要叠装旧版。服务器和客户端的武器版本须一致，Core、Acoustics 均沿用 0.1.1。
+从 0.1.4 升级：退出游戏并备份，只需替换 `mods` 中的 Apex-Legends-Arsenal 主模组 JAR。更早版本请按下方完整安装步骤更换枪包。不要叠装旧版。服务器和客户端的武器版本须一致，Core、Acoustics 均沿用 0.1.1。
 
 | 下载（点击组件名） | 安装位置 | 依赖与用途 |
 |---|---|---|
@@ -16,14 +16,14 @@
 | [NeoForge 21.1.268](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar) | 双端，安装到 1.21.1 | 依赖上行环境，安装器不放进 mods |
 | [TaCZ 1.2.0-hotfix2](https://modrinth.com/mod/timeless-and-classics-zero/version/ynVt8gti) | 双端 mods | 选择 NeoForge 版；下列组件均使用该版游戏与加载器 |
 | [Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) | 双端 mods | 需要 TaCZ，提供公共逻辑。不要替换成 Forge 0.1.0 |
-| [Arsenal Acoustics 0.1.1（随完整包）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.4-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.4-NeoForge-1.21.1-Full.zip) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
+| [Arsenal Acoustics 0.1.1（随完整包）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.5-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.5-NeoForge-1.21.1-Full.zip) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
 | [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/br1MuS1v) | 客户端 mods | 依赖 TaCZ，枪模显示必需 |
-| **[Apex Legends Arsenal 0.1.4 · Full](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.4-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.4-NeoForge-1.21.1-Full.zip)** | 解压到实例根目录 | 11 个 JAR + 912 份枪包文件；含本表所有模组，不含游戏或加载器 |
-| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.4-arsenal-neo121-full) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
-| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.4-arsenal-neo121-full) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
-| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.4-arsenal-neo121-full) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
-| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.4-arsenal-neo121-full) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
-| [Axle 1.2.0-alpha.29-htl.4](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.4-arsenal-neo121-full) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
+| **[Apex Legends Arsenal 0.1.5 · Full](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.5-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.5-NeoForge-1.21.1-Full.zip)** | 解压到实例根目录 | 11 个 JAR + 912 份枪包文件；含本表所有模组，不含游戏或加载器 |
+| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.5-arsenal-neo121-full) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
+| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.5-arsenal-neo121-full) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
+| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.5-arsenal-neo121-full) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
+| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.5-arsenal-neo121-full) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
+| [Axle 1.2.0-alpha.29-htl.4](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.5-arsenal-neo121-full) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
 | [Cloth Config 15.0.166](https://modrinth.com/mod/cloth-config/version/hKRoaPL6) | 客户端 mods，可选 | NeoForge 版。用于 TaCZ 设置界面，包括枪声强度与开镜准心颜色 |
 | TaCZ 内置库 | 无需另装 | BCEL 6.6.1、Commons Math 3.6.1、LuaJ Core/JSE 3.0.8-figura、Simple Bedrock Model 2.6.4 |
 
@@ -32,9 +32,25 @@
 3. 完整客户端一共 11 个 JAR，同名只留一份。专用服务器装主模组、Arsenal Core、TaCZ、`tacz/htl_arms/`；使用 Axle 身法时双端再装相同版本的 Axle。不要把客户端专用组件装到专服。
 4. 不覆盖个人设置。推荐视野 120、视野效果 0%、上限 240 FPS，保留自己的鼠标灵敏度。在 TaCZ 设置 → 开镜灵敏度中，将 1× 设为 1.10，开启“所有倍率同步 1× 的 cm/360”；关闭同步可独立设置。滚轮上前进、下跳跃时避免与快捷栏滚动重复绑定。
 
-SHA-256：`61d1f1b3c09166db3bcbefa8934451311499135b391eda5db8a841c9f43431c7`
+SHA-256：`0b9fd6d224461a50cccf13cae1dafddfd8c79137a96f18f70920cddb1ba5479c`
 
 对应源码：[TaCZ](https://github.com/MCModderAnchor/TACZ/archive/3d994ee93683a0e6f6234bb07b49bd1fb26e26a2.zip) · [TaCZ 源码 JAR](https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2-sources.jar) · [Mesh Loader](https://github.com/VellEagle/TacZMeshLoader/archive/acd6dfeff768bea743229a976d6154983a147ae1.zip) · [Cloth Config](https://github.com/shedaniel/ClothConfig/archive/ac2c6f03f4a4a7886f19421a4bc8c171697c464f.zip)。许可和原作者见 ZIP 内的 `Arsenal-Info/NOTICES.txt`。
+
+### 0.1.5 · 切枪、持续射击与特效性能
+
+- **切枪**：通过 TaCZ 自带队列预加载四把原皮枪的模型和动画，预先整理特效网格、骨骼挂点和皮肤阶段表。击杀数仍按实际物品读取。
+- **连续开火**：第一人称枪模在兼容的 Sodium 实体顶点格式下按批提交，保留 Mesh Loader 原有的骨骼变换和顶点顺序。未安装 Sodium、开启 Iris 光影、使用包裹过的渲染器或非标准格式时走原通路。没有新增必装前置。
+- **特效和界面**：同一网格一次绘制内复用共享顶点的变换，合并相邻 HUD 图元。没有删减模型、粒子、动画、枪声层或弹道。0.1.4 的 912 个枪包文件和 10 个配套 JAR 内容不变。
+
+## 实机复核
+
+同机隔离测试，53 个运行模组外加测试探针，1280×800、120 FOV、240 FPS 上限、垂直同步关、粒子全部。连续 16 发，9 组武器/皮肤，首圈预热。0.1.4 → 0.1.5 两次冷启动合并：切枪 P95 7.17 → 6.97 ms，连射 P95 8.38 → 8.42 ms，特效组连射 P95 9.19 → 9.16 ms。连射渲染线程平均分配 613 → 441 KiB/帧。帧间隔不是显卡独占耗时，且有局间波动，不代表稳定 240 FPS。
+
+连射 P95 在两轮旧版的波动范围内，没有稳定下降；中位数 5.17 → 4.95 ms，超过 16.67 ms 的帧 41/11522 → 29/11880。进化神话 C.A.R. 仍是最重的组合，不是所有皮肤的 P95 都更低。
+
+每次长测客户端与集成服务端各记录 432 发；另测首拔、双枪、配件、彩弹、声音与换弹。未覆盖专服、多人齐射和所有光影组合。
+
+[0.1.4 完整包与发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.4-arsenal-neo121-full)
 
 ### 0.1.4 · 共享枪管与金镜、独立彩蛋槽、首拔与电冲音效
 
