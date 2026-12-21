@@ -6,9 +6,9 @@
 
 ## NeoForge 1.21.1
 
-**[下载 0.1.6 完整包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.6-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.6-NeoForge-1.21.1-Full.zip) · [发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.6-arsenal-neo121-full)**　只需一个 ZIP，内含武器 0.1.6、全部模组前置、四个 HT 客户端组件和 Axle 身法适配版。GitHub 自动生成的 Source code 不是安装包。
+**[下载 0.1.7 完整包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.7-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.7-NeoForge-1.21.1-Full.zip) · [发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.7-arsenal-neo121-full)**　只需一个 ZIP，内含武器 0.1.7、全部模组前置、四个 HT 客户端组件和 Axle 身法适配版。GitHub 自动生成的 Source code 不是安装包。
 
-从 0.1.5 升级：退出并备份存档、旧版模组与枪包。**同时替换主模组 JAR、Axle JAR 和整个 `tacz/htl_arms/`**。不要只换主模组，也不要叠装旧版。服务器和客户端的武器版本须一致，Core、Acoustics 均沿用 0.1.1。
+从 0.1.6 升级：退出游戏并备份存档、旧模组和配置。**同时替换 Arsenal 主模组 JAR 和整个 `tacz/htl_arms/` 文件夹**。特殊弹效新增网络消息，服务器与客户端均须使用 0.1.7。Core、Acoustics 沿用 0.1.1，Axle 沿用 htl.5。
 
 | 下载（点击组件名） | 安装位置 | 依赖与用途 |
 |---|---|---|
@@ -16,14 +16,14 @@
 | [NeoForge 21.1.268](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar) | 双端，安装到 1.21.1 | 依赖上行环境，安装器不放进 mods |
 | [TaCZ 1.2.0-hotfix2](https://modrinth.com/mod/timeless-and-classics-zero/version/ynVt8gti) | 双端 mods | 选择 NeoForge 版；下列组件均使用该版游戏与加载器 |
 | [Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) | 双端 mods | 需要 TaCZ，提供公共逻辑。不要替换成 Forge 0.1.0 |
-| [Arsenal Acoustics 0.1.1（随完整包）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.6-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.6-NeoForge-1.21.1-Full.zip) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
+| [Arsenal Acoustics 0.1.1（随完整包）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.7-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.7-NeoForge-1.21.1-Full.zip) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
 | [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/br1MuS1v) | 客户端 mods | 依赖 TaCZ，枪模显示必需 |
-| **[Apex Legends Arsenal 0.1.6 · Full](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.6-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.6-NeoForge-1.21.1-Full.zip)** | 解压到实例根目录 | 11 个 JAR + 952 份枪包文件；含本表所有模组，不含游戏或加载器 |
-| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.6-arsenal-neo121-full) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
-| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.6-arsenal-neo121-full) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
-| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.6-arsenal-neo121-full) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
-| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.6-arsenal-neo121-full) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
-| [Axle 1.2.0-alpha.29-htl.5](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.6-arsenal-neo121-full) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
+| **[Apex Legends Arsenal 0.1.7 · Full](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.7-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.7-NeoForge-1.21.1-Full.zip)** | 解压到实例根目录 | 11 个 JAR + 952 份枪包文件；含本表所有模组，不含游戏或加载器 |
+| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.7-arsenal-neo121-full) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
+| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.7-arsenal-neo121-full) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
+| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.7-arsenal-neo121-full) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
+| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.7-arsenal-neo121-full) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
+| [Axle 1.2.0-alpha.29-htl.5](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.7-arsenal-neo121-full) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
 | [Cloth Config 15.0.166](https://modrinth.com/mod/cloth-config/version/hKRoaPL6) | 客户端 mods，可选 | NeoForge 版。用于 TaCZ 设置界面，包括枪声强度与开镜准心颜色 |
 | TaCZ 内置库 | 无需另装 | BCEL 6.6.1、Commons Math 3.6.1、LuaJ Core/JSE 3.0.8-figura、Simple Bedrock Model 2.6.4 |
 
@@ -32,11 +32,22 @@
 3. 完整客户端一共 11 个 JAR，同名只留一份。专用服务器装主模组、Arsenal Core、TaCZ、`tacz/htl_arms/`；使用 Axle 身法时双端再装相同版本的 Axle。不要把客户端专用组件装到专服。
 4. 不覆盖个人设置。推荐视野 120、视野效果 0%、上限 240 FPS，保留自己的鼠标灵敏度。在 TaCZ 设置 → 开镜灵敏度中，将 1× 设为 1.10，开启“所有倍率同步 1× 的 cm/360”；关闭同步可独立设置。滚轮上前进、下跳跃时避免与快捷栏滚动重复绑定。
 
-SHA-256：`97829d5f42972e50c11792f69e35897886faef3e36abc1732c35f10c8c6da070`
+SHA-256：`5efef691a08b84b4b2945275e9f965e6a19bc172f394aa1ba2d7adeaf06fd887`
 
 对应源码：[TaCZ](https://github.com/MCModderAnchor/TACZ/archive/3d994ee93683a0e6f6234bb07b49bd1fb26e26a2.zip) · [TaCZ 源码 JAR](https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2-sources.jar) · [Mesh Loader](https://github.com/VellEagle/TacZMeshLoader/archive/acd6dfeff768bea743229a976d6154983a147ae1.zip) · [Cloth Config](https://github.com/shedaniel/ClothConfig/archive/ac2c6f03f4a4a7886f19421a4bc8c171697c464f.zip)。许可和原作者见 ZIP 内的 `Arsenal-Info/NOTICES.txt`。
 
-### 0.1.6 · 开关镜、电冲配件与皮肤、枪声、Axle 改键
+### 0.1.7 · C.A.R. 切换与检视、弹迹、威胁镜和枪声
+
+- **C.A.R. 切换**：原皮、神话、进化神话各有腰射和开镜切换动作。换口径只切换后续装填偏好，不退出现有弹匣。电槌的干扰器与锤击点通过开火模式键切换。补充检视时眼部与手中遗物的联动特效。
+- **弹迹**：普通 C.A.R.、平行使用暖色曳光，电冲、复仇保留能量效果。干扰器用紫色电弧，锤击点用橙金曳光，命中粒子分别处理。以发射时弹种为准，不随命中前切枪而变。
+- **数字威胁镜**：开镜时在镜片范围内填色显示可见敌对目标，不再使用全屏描边。移除本模组 64 格上限；仍受实体追踪、渲染距离与遮挡限制。
+- **改装与准心**：无可用皮肤的枪不再强加空槽，保留卸下旧件的入口；修正槽位变化后的按钮位置。腰射线条变细，C.A.R. 和电冲十字去掉中心点，不改开镜准心颜色。修复长弹效名称与弹量数字重叠。
+- **枪声**：重新混合 C.A.R.、平行和电冲的 91 个声音文件，调整起音、持续层和尾音，不覆盖现有音量设置。
+
+#### 实机复核
+隔离实测覆盖 89 项装配与换弹检查、12 条切换动画、普通及特殊检视、两种弹效、72 格敌人及遮挡对照。单实例录音 11 组，216 发两端计数一致。另一次并行冷启动时集成服务器严重卡顿，出现首匣电冲预测与服务端计数不一致。未验证专服多人和全部光影组合。
+
+### 历史版本：[0.1.6](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.6-arsenal-neo121-full) · 开关镜、电冲配件与皮肤、枪声、Axle 改键
 
 - **Axle 身法**：穿戴对应附魔的靴子，二段跳和 Dash 未单独绑定时跟随跳跃键，默认空格。两者都可用时优先二段跳。给 Dash 绑定主键或副键后，普通跳跃不再触发 Dash；清除两处绑定后恢复。
 - **开关镜**：四把武器减少起动等待，入镜、退镜分开计时。配件的速度修饰仍生效，不修改普通 TaCZ 武器。
