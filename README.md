@@ -6,9 +6,9 @@
 
 ## NeoForge 1.21.1
 
-**[下载 0.1.14 完整包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.14-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.14-NeoForge-1.21.1-Full.zip) · [发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.14-arsenal-neo121-full)**　安装请下载 Full.zip，不要下载 GitHub 自动生成的 Source code。下面的模组已随包提供；Java、Minecraft、NeoForge 和可选光影另装。
+**[下载 0.1.15 完整包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.15-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.15-NeoForge-1.21.1-Full.zip) · [发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.15-arsenal-neo121-full)**　安装请下载 Full.zip，不要下载 GitHub 自动生成的 Source code。下面的模组已随包提供；Java、Minecraft、NeoForge 和可选光影另装。
 
-**升级旧版**：退出游戏并备份实例，移出旧的主模组 JAR、Arsenal Acoustics 和整个 `tacz/htl_arms/`，再从 ZIP 合并 `mods/`、`tacz/`。不要新旧叠放，也不要删除其他枪包。相较公开版 0.1.9，主模组升至 0.1.14、声音前置升至 0.1.3，其余 9 个 JAR 未变。
+**从 0.1.14 升级**：退出游戏并备份实例，移出旧的 Apex Legends Arsenal JAR 和整个 `tacz/htl_arms/`，再换上新版主 JAR 和同名枪包目录。**不能只换 JAR**，原皮 C.A.R. 的模型和动画需要配套更新。其余 10 个 JAR 未变，无需重复安装。其他枪包和个人设置请保留。
 
 ### 推荐光影与兼容范围
 
@@ -34,14 +34,14 @@
 | [NeoForge 21.1.268](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar) | 双端，安装到 1.21.1 | 依赖上行环境，安装器不放进 mods |
 | [TaCZ 1.2.0-hotfix2](https://modrinth.com/mod/timeless-and-classics-zero/version/ynVt8gti) | 双端 mods | 选择 NeoForge 版；下列组件均使用该版游戏与加载器 |
 | [Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) | 双端 mods | 需要 TaCZ，提供公共逻辑。不要替换成 Forge 0.1.0 |
-| [Arsenal Acoustics 0.1.3（随完整包）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.14-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.14-NeoForge-1.21.1-Full.zip) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
+| [Arsenal Acoustics 0.1.3（随完整包）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.15-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.15-NeoForge-1.21.1-Full.zip) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
 | [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/br1MuS1v) | 客户端 mods | 依赖 TaCZ，枪模显示必需 |
-| **[Apex Legends Arsenal 0.1.14 · Full](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.14-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.14-NeoForge-1.21.1-Full.zip)** | 解压到实例根目录 | 11 个 JAR + 1,270 份枪包文件；含本表所有模组，不含游戏或加载器 |
-| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.14-arsenal-neo121-full) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
-| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.14-arsenal-neo121-full) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
-| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.14-arsenal-neo121-full) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
-| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.14-arsenal-neo121-full) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
-| [Axle 1.2.0-alpha.29-htl.5](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.14-arsenal-neo121-full) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
+| **[Apex Legends Arsenal 0.1.15 · Full](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.15-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.15-NeoForge-1.21.1-Full.zip)** | 解压到实例根目录 | 11 个 JAR + 1,270 份枪包文件；含本表所有模组，不含游戏或加载器 |
+| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.15-arsenal-neo121-full) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
+| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.15-arsenal-neo121-full) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
+| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.15-arsenal-neo121-full) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
+| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.15-arsenal-neo121-full) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
+| [Axle 1.2.0-alpha.29-htl.5](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.15-arsenal-neo121-full) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
 | [Cloth Config 15.0.166](https://modrinth.com/mod/cloth-config/version/hKRoaPL6) | 客户端 mods，可选 | NeoForge 版。用于 TaCZ 设置界面，包括枪声强度与开镜准心颜色 |
 | TaCZ 内置库 | 无需另装 | BCEL 6.6.1、Commons Math 3.6.1、LuaJ Core/JSE 3.0.8-figura、Simple Bedrock Model 2.6.4 |
 
@@ -50,17 +50,25 @@
 3. 完整客户端一共 11 个 JAR，同名只留一份。专用服务器装主模组、Arsenal Core、TaCZ、`tacz/htl_arms/`；使用 Axle 身法时双端再装相同版本的 Axle。不要把客户端专用组件装到专服。
 4. 不覆盖个人设置。推荐视野 120、视野效果 0%、上限 240 FPS，保留自己的鼠标灵敏度。在 TaCZ 设置 → 开镜灵敏度中，将 1× 设为 1.10，开启“所有倍率同步 1× 的 cm/360”；关闭同步可独立设置。滚轮上前进、下跳跃时避免与快捷栏滚动重复绑定。
 
-SHA-256：`c6eea9675172bbd5db57bf6dd7c4cb7fcccbb95914389ac9f4bd8b6254e335ed`
+SHA-256：`0de40a9a078a7cfcb1c3e7a40f29a949718b50ecafd23628ac4a8c2caceebbe1`
 
 对应源码：[TaCZ](https://github.com/MCModderAnchor/TACZ/archive/3d994ee93683a0e6f6234bb07b49bd1fb26e26a2.zip) · [TaCZ 源码 JAR](https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2-sources.jar) · [Mesh Loader](https://github.com/VellEagle/TacZMeshLoader/archive/acd6dfeff768bea743229a976d6154983a147ae1.zip) · [Cloth Config](https://github.com/shedaniel/ClothConfig/archive/ac2c6f03f4a4a7886f19421a4bc8c171697c464f.zip)。许可和原作者见 ZIP 内的 `Arsenal-Info/NOTICES.txt`。
 
-### 0.1.14 更新
+### 0.1.15 更新
+
+- **C.A.R. 原皮换弹**：修复战术换弹和空仓换弹开始时弹匣槽已空的问题。旧匣现在会先留在枪上，随动作拔出，再插入新匣。
+- **C.A.R. 神话与进化神话**：两种形态的四套配色分别驱动能量柱、虹膜亮环和附近方块的补光，保留黑色瞳孔与开镜视线。
+- **电冲、复仇女神**：增强开火时的蓝色反光，修复关闭光影时部分开火帧墙光消失的问题。连射不会逐发累加亮度。调整近墙高光，保留石英、木板和金属的反光差异。
+
+**验证范围**：NeoForge 1.21.1 隔离单人世界，使用 53 模组组合，分别关闭光影和开启 Complementary Reimagined r5.10.1。每轮 73 项检查通过，合计 230 次客户端开火与集成服务端事件一致。测试覆盖两种换弹、八套 C.A.R. 神话外观的持枪与开镜、近墙补光、距离衰减及玻璃遮挡。未验证所有光影、远程专服或公网延迟。
+
+### 历史版本：[0.1.14](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.14-arsenal-neo121-full) 更新
 
 - **R-99**：新增轻型弹药冲锋枪、16 件皮肤和专用音效。刀刃、革命者、神秘线圈按 1 / 3 / 5 杀改变外观；猛禽系列的推进器尾焰与枪口闪光分别跟随各自挂点。
 - **平行步枪**：新增「路怒」即用配件，与同名皮肤分开。每第 5 发获得双倍直击与溅射，击杀后留下 12 秒延时爆炸。
 - **枪身和光效**：修正背负姿势、电冲物品栏朝向和开火方块动画、C.A.R. 特殊弹道与声音层。改善枪体曲面、材质分区和近墙反光，电冲与复仇女神采用蓝色枪口放电。
 
-### 验证范围
+#### 0.1.14 验证范围
 
 - 完整包另加上述 Iris、Sodium 和光影，在隔离客户端测试两把能量枪的 6 种外观及 R-99 实弹对照。无需另装 TaCZ Fixes 才能使用推荐光影。
 - 另在扩展模组组合中开关光影复核：8 组常规测试，1,152 发客户端与单机服务端事件一致。密集截图压力测试中两组 R-99 发射间隔超过 120 ms，起音会分段；降低截图频率后六组连射均正常。未覆盖所有光影或远程专服。

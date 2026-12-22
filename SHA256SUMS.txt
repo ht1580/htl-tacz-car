@@ -13,3 +13,4 @@ a08a95bdbd5a8a078144ae52f75ff8b382ba79b96a5a7d1dc1b9419beed04ea7  Apex-Legends-A
 23df1f68e2ca1d34a3a8ef61fd01953be489a2e086c98da0197eaff5bc6f9f0b  Apex-Legends-Arsenal-0.1.8-NeoForge-1.21.1-Full.zip
 165dc767b757c6dab4833dabd475788e35b22cd62cef951bdca4611a21abb49f  Apex-Legends-Arsenal-0.1.9-NeoForge-1.21.1-Full.zip
 c6eea9675172bbd5db57bf6dd7c4cb7fcccbb95914389ac9f4bd8b6254e335ed  Apex-Legends-Arsenal-0.1.14-NeoForge-1.21.1-Full.zip
+0de40a9a078a7cfcb1c3e7a40f29a949718b50ecafd23628ac4a8c2caceebbe1  Apex-Legends-Arsenal-0.1.15-NeoForge-1.21.1-Full.zip
