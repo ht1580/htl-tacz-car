@@ -1,0 +1,82 @@
+{
+  "version": "0.1.16",
+  "patch": "Opt4",
+  "upstream": "https://github.com/Quietmirror/htl-tacz-car-opt4/tree/95420b751d0aced4322e713e70c6576663e5fb83",
+  "sourcePatchCommit": "95420b751d0aced4322e713e70c6576663e5fb83",
+  "runtime": {
+    "minecraft": "1.21.1",
+    "neoforge": "21.1.268",
+    "java": 21
+  },
+  "mrpack": "Arsenal-0.1.16-Opt4-Client.mrpack",
+  "mrpack_sha256": "d0681964e5d826b3c150887dfe4e76ab29bf3bb8b41659f90ea01aec33ebdb23",
+  "main": "mods/Apex-Legends-Arsenal-0.1.16+mc1.21.1-neoforge.jar",
+  "main_sha256": "b2eaa6a38c53be1fd4a71bbc21ea7c9a9a59e5ab659390e794f103b5edc4a1cd",
+  "manifest_sha256": "84418e7ab4c7c12cb1f3ab2e5f1017ce82614c8f30d4912201aae23dec7c3def",
+  "entries": 1820,
+  "gunpack": 1809,
+  "mods": {
+    "apexfovmdh": [
+      "mods/apexfovmdh-1.2.0+mc1.21.1-neoforge.jar",
+      "1.2.0"
+    ],
+    "arsenalcore": [
+      "mods/arsenalcore-0.1.1+mc1.21.1-neoforge.jar",
+      "0.1.1+mc1.21.1"
+    ],
+    "axle": [
+      "mods/axle-1.2.0-alpha.29-htl.5-mc1.21.1-neoforge.jar",
+      "1.2.0-alpha.29-htl.5"
+    ],
+    "cloth_config": [
+      "mods/cloth-config-15.0.166-neoforge.jar",
+      "15.0.166"
+    ],
+    "htlinput": [
+      "mods/htl-input-1.2.0+mc1.21.1-neoforge.jar",
+      "1.2.0"
+    ],
+    "htoptics": [
+      "mods/htoptics-1.0.0+mc1.21.1-neoforge.jar",
+      "1.0.0"
+    ],
+    "htspeed": [
+      "mods/htspeed-1.0.0+mc1.21.1-neoforge.jar",
+      "1.0.0"
+    ],
+    "taczmeshloader": [
+      "mods/tacz-mesh-loader-neoforge-1.21.1-0.3.0.jar",
+      "0.3.0"
+    ],
+    "tacz": [
+      "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+      "1.2.0-hotfix2"
+    ],
+    "arsenal_acoustics": [
+      "mods/Arsenal-Acoustics-0.1.4+mc1.21.1-neoforge.jar",
+      "0.1.4+mc1.21.1"
+    ],
+    "htltacz": [
+      "mods/Apex-Legends-Arsenal-0.1.16+mc1.21.1-neoforge.jar",
+      "0.1.16+mc1.21.1"
+    ]
+  },
+  "changes_vs_unpublished_0116": [
+    "mods/Apex-Legends-Arsenal-0.1.16+mc1.21.1-neoforge.jar",
+    "tacz/htl_arms/assets/htl_arms/display/guns/car_display.json",
+    "tacz/htl_arms/assets/htl_arms/display/guns/devotion_display.json",
+    "tacz/htl_arms/assets/htl_arms/display/guns/flatline_display.json",
+    "tacz/htl_arms/assets/htl_arms/display/guns/nemesis_display.json",
+    "tacz/htl_arms/assets/htl_arms/display/guns/peacekeeper_display.json",
+    "tacz/htl_arms/assets/htl_arms/display/guns/r99_display.json",
+    "tacz/htl_arms/assets/htl_arms/display/guns/volt_display.json",
+    "tacz/htl_arms/assets/htl_arms/display/guns/wingman_display.json"
+  ],
+  "acceptance": {
+    "offline": "PENDING",
+    "game": "PENDING",
+    "performance": "PENDING",
+    "apex_reference": "PENDING",
+    "multiplayer": "PENDING"
+  }
+}

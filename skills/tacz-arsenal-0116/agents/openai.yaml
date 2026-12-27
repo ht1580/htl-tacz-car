@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arsenal 0.1.16 · 跨设备接手"
+  short_description: "核验三枪版、经本机确认后协助装入隔离客户端，按检查表继续实测"
+  default_prompt: "用 $tacz-arsenal-0116 接手 0.1.16。先列未验证项和本机安装方案，等待本机使用者确认，不安装或启动。"
