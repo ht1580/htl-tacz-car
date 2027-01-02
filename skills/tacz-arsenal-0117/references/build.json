@@ -1,0 +1,77 @@
+{
+  "version": "0.1.17",
+  "patch": "Opt13",
+  "upstream": "https://github.com/Quietmirror/htl-tacz-car-opt4/tree/6cddee330f91f399c16537e2b649bd2beaa2614c",
+  "sourcePatchCommit": "6cddee330f91f399c16537e2b649bd2beaa2614c",
+  "runtime": {
+    "minecraft": "1.21.1",
+    "neoforge": "21.1.268",
+    "java": 21
+  },
+  "mrpack": "Arsenal-0.1.17-Opt13-Client.mrpack",
+  "mrpack_sha256": "547999f0b4e2ac065d7233502e8f61b632dec0c0f2a53be70e7d42371b9f9533",
+  "main": "mods/Apex-Legends-Arsenal-0.1.17+mc1.21.1-neoforge.jar",
+  "main_sha256": "8cce0bda203cad78c3e340ca6cee51e357f34e9a64c99b1d9a81029ef14524e0",
+  "manifest_sha256": "ce6486051045584c43e8026fc3502e117c12d8208f20609af0340969035270db",
+  "entries": 1820,
+  "gunpack": 1809,
+  "mods": {
+    "apexfovmdh": [
+      "mods/apexfovmdh-1.2.0+mc1.21.1-neoforge.jar",
+      "1.2.0"
+    ],
+    "arsenalcore": [
+      "mods/arsenalcore-0.1.1+mc1.21.1-neoforge.jar",
+      "0.1.1+mc1.21.1"
+    ],
+    "axle": [
+      "mods/axle-1.2.0-alpha.29-htl.5-mc1.21.1-neoforge.jar",
+      "1.2.0-alpha.29-htl.5"
+    ],
+    "cloth_config": [
+      "mods/cloth-config-15.0.166-neoforge.jar",
+      "15.0.166"
+    ],
+    "htlinput": [
+      "mods/htl-input-1.2.0+mc1.21.1-neoforge.jar",
+      "1.2.0"
+    ],
+    "htoptics": [
+      "mods/htoptics-1.0.0+mc1.21.1-neoforge.jar",
+      "1.0.0"
+    ],
+    "htspeed": [
+      "mods/htspeed-1.0.0+mc1.21.1-neoforge.jar",
+      "1.0.0"
+    ],
+    "taczmeshloader": [
+      "mods/tacz-mesh-loader-neoforge-1.21.1-0.3.0.jar",
+      "0.3.0"
+    ],
+    "tacz": [
+      "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+      "1.2.0-hotfix2"
+    ],
+    "arsenal_acoustics": [
+      "mods/Arsenal-Acoustics-0.1.4+mc1.21.1-neoforge.jar",
+      "0.1.4+mc1.21.1"
+    ],
+    "htltacz": [
+      "mods/Apex-Legends-Arsenal-0.1.17+mc1.21.1-neoforge.jar",
+      "0.1.17+mc1.21.1"
+    ]
+  },
+  "acceptance": "See QA/REPORT.md for versioned evidence and unchecked items.",
+  "changes_vs_0116_opt13": [
+    "mods/Apex-Legends-Arsenal-0.1.17+mc1.21.1-neoforge.jar",
+    "tacz/htl_arms/assets/htl_arms/display/guns/peacekeeper_display.json",
+    "tacz/htl_arms/assets/htl_arms/display/guns/wingman_display.json",
+    "tacz/htl_arms/assets/htl_arms/gunpack_info.json",
+    "tacz/htl_arms/assets/htl_arms/htl_skins/fl_evolved.json",
+    "tacz/htl_arms/assets/htl_arms/htl_skins/fl_heat_sink.json",
+    "tacz/htl_arms/assets/htl_arms/htl_skins/fl_heavy_metal.json",
+    "tacz/htl_arms/assets/htl_arms/htl_skins/fl_overheat.json",
+    "tacz/htl_arms/assets/htl_arms/htl_skins/fl_top_tier.json",
+    "tacz/htl_arms/data/htl_arms/index/guns/peacekeeper.json"
+  ]
+}

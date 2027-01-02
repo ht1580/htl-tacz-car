@@ -2,24 +2,33 @@
 
 # Apex Legends Arsenal
 
-为 TaCZ 制作的《Apex 英雄》武器与皮肤模组。**0.1.16 Opt4 是交接测试版**，0.1.15 保留为正式下载。两版不能混装。
+为 TaCZ 制作的《Apex 英雄》武器包。**Minecraft Java 1.21.1 · NeoForge 21.1.268 · Java 21**。0.1.17 已整合 [Quietmirror Opt13](https://github.com/Quietmirror/htl-tacz-car-opt4/tree/6cddee330f91f399c16537e2b649bd2beaa2614c)。不要再装旧版补丁。
 
-## 0.1.16 Opt4 · 跨设备测试版
+## 0.1.17 · 八把武器与 76 款皮肤
 
-**[下载唯一交接 ZIP（472.6 MiB）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.16-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.16-Opt4-Handoff.zip)** · [预发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.16-arsenal-neo121-full) · [SHA-256](SHA256SUMS.txt)
+**[下载 0.1.17 完整 ZIP · 867.8 MiB](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.17-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.17-Opt13.zip)**　[发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.17-arsenal-neo121-full) · [校验值](SHA256SUMS.txt) · [测试报告](docs/0.1.17/REPORT.md)
 
-新增**小帮手、专注、和平捍卫者**，共 8 把枪、76 件可装卸皮肤。新增 28 件皮肤、2 种弹药、8 件常规配件和 11 件即用配件。已把 [Quietmirror Opt4](https://github.com/Quietmirror/htl-tacz-car-opt4/tree/95420b751d0aced4322e713e70c6576663e5fb83) 从 0.1.15 移植到 0.1.16 主模组，并为八把枪显式指定 mesh。**无需再下载或叠加旧补丁**。本版已编译打包，合并后没有做离线复核、实机或性能测试，留给接手设备验证。
+C.A.R.、VK-47 平行步枪、复仇女神、电冲、R-99、小帮手、专注和和平捍卫者。共 8 把枪、76 款可装卸皮肤、5 种弹药。图标、皮肤与即用配件均在 **Apex Legends Arsenal** 创造标签内。
 
-1. **只取 `Apex-Legends-Arsenal-0.1.16-Opt4-Handoff.zip`**，不要选 GitHub 的 Source code。解压至新工作目录，保留 `.agents`；不要把外层 ZIP 扔进 mods。
-2. 用 Codex 打开同时含 `AGENTS.md` 和 `client/` 的目录，说 **“继续”**。助手会按内置项目 Skill 读取 `PROGRESS.md`，从第一项待测内容开始。未自动识别时，直接让它读 `AGENTS.md`，无须全局装 Skill。
-3. **先由目标设备使用者授权。** 未确认只读说明。离线检查、新增隔离实例、启动及实测分别确认。选择手动安装时，在支持本地整合包的启动器里导入 `client/` 下的 `.mrpack`，只能新建实例。首次安装或需联网补齐 Java、游戏和加载器，登录由使用者本人操作。旧实例不改动。
-4. [接手 Skill](skills/tacz-arsenal-0116/SKILL.md) · [安装、检查器用法与回退](skills/tacz-arsenal-0116/references/client.md) · [三枪配方与装配](skills/tacz-arsenal-0116/references/three-guns.md) · [Opt4 故障定位](skills/tacz-arsenal-0116/references/diagnostics.md) · [验收方法与停止标准](skills/tacz-arsenal-0116/references/verification.md)
+1. 下载 `Apex-Legends-Arsenal-0.1.17-Opt13.zip`。解压到新目录，不是 GitHub 自动生成的 Source code，也不要将外层 ZIP 放进 `mods/`。
+2. 用支持 mrpack 的启动器导入根目录的 `Arsenal-0.1.17-Opt13-Client.mrpack`，**新建独立实例**。含 11 个 JAR 和 1,809 份枪包文件。客户端、Java、游戏、加载器、光影和账号不随包分发。
+3. 已有实例升级：退出并备份。整体替换旧主模组、旧版 Acoustics 与整个 `tacz/htl_arms/`，其余依赖按[安装与回退](skills/tacz-arsenal-0117/references/client.md)核对。不能叠装、不能只替换 JAR。不要把全套客户端模组直接装进独立服。
+4. 跨设备接手：解压后保留 `.agents/` 和 `skills/`。让 Codex 或 Claude 打开含 AGENTS.md 的目录，说“继续”。要先得到设备使用者许可，再进行相应检查、安装或测试。另附 432 张实机截图，解压后打开 `QA/index.html` 对照。不含私人开发工程。
 
-**停止目标**：同条件对照 Apex，逐项记录动作、瞄准与后座、开火节奏、多层声音、击杀进阶、光效和材质；回归原五枪和 TaCZ 原生武器，检查 P95/P99 与专服一致性。最后一次修正后，同一构建连续两轮无新增问题，适用项全部有证据且无未解释的明显差异，才标记相应范围达标。缺权限、参考或环境明确标为阻塞，不能以“能启动”或“检查器通过”代替还原验收。
+**0.1.17 已知问题（列入 0.1.18）**：小帮手开火时枪口上扬不明显；和平捍卫者的进化神话皮检视缺少小型护盾电池，弹道不易看见，退镜转腰射后仍会短暂保留收束；专注的枪声仍需调整。
 
-### 0.1.16 的运行环境与全部前置
+### 玩法和修正
 
-下表是版本与来源索引，**不是第二份下载清单**。模组已随内层客户端提供。可选光影不自动安装，轻量预设仅放在外层 `optional/`。
+- **和平捍卫者**：精准收束默认内置，不占槽。TaCZ 切换开火模式键开关；旧枪上的命名收束器可取回一次。四角腰射，开镜三段向内变青；实测每发 9 颗，半角 4.620° → 3.927° → 3.003° → 2.079°，关闭后回到 4.620°。修正拉栓时整套枪和手翻转。
+- **小帮手**：四线空心腰射、机瞄圆环；装镜后不再重叠。修正增压和命中反馈边界。**专注**：分离起转、停火、同型切枪和服务端时间，检查三紫与独立涡轮不叠加。
+- **平行**：散热器、重金属、过热、最高段位重新匹配灯色。修正击杀已升级但网格仍用零杀底图；只预取当前外观下一档的 PBR 图，不重建整套动作。路怒进化单独调暖色。
+- **兼容性**：Opt13 仅优化符合条件的静态网格与动画解析，保留未知资源和动态变形回退。同一运行文件集 31 次独立启动通过记录检查，覆盖 84 种外观、两种光影状态与实装回读。 不能把通过检查等同于所有设备提速或完整还原。
+
+[装配、配方和弹量](skills/tacz-arsenal-0117/references/three-guns.md) · [实测明细](docs/0.1.17/RESULTS.csv) · [性能对照](docs/0.1.17/BENCHMARK.md) · [原版参照](docs/0.1.17/REFERENCES.md) · [接手 Skill](skills/tacz-arsenal-0117/SKILL.md) · [验收与停止标准](skills/tacz-arsenal-0117/references/verification.md) · [故障定位](skills/tacz-arsenal-0117/references/diagnostics.md)
+
+### 运行环境、前置和间接依赖
+
+这是来源表，不是第二份下载清单。11 个 JAR 以[运行清单](skills/tacz-arsenal-0117/references/runtime.sha256)为准。
 
 | 下载（点击组件名） | 安装位置 | 依赖与用途 |
 |---|---|---|
@@ -27,22 +36,34 @@
 | [NeoForge 21.1.268](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar) | 双端，安装到 1.21.1 | 依赖上行环境，安装器不放进 mods |
 | [TaCZ 1.2.0-hotfix2](https://modrinth.com/mod/timeless-and-classics-zero/version/ynVt8gti) | 双端 mods | 选择 NeoForge 版；下列组件均使用该版游戏与加载器 |
 | [Arsenal Core 0.1.1](https://github.com/ht1580/arsenal-core/releases/download/v0.1.1-neoforge-1.21.1/arsenalcore-0.1.1-mc1.21.1-neoforge.jar) | 双端 mods | 需要 TaCZ，提供公共逻辑。不要替换成 Forge 0.1.0 |
-| [Arsenal Acoustics 0.1.4（随交接包）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.16-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.16-Opt4-Handoff.zip) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
+| [Arsenal Acoustics 0.1.4（随包）](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.17-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.17-Opt13.zip) | 客户端 mods | 声音前置，依赖 TaCZ 1.2.x。使用本体时必装；不是 Core 的替代品 |
 | [TaCZ Mesh Loader 0.3.0](https://modrinth.com/mod/tacz-mesh-loader/version/br1MuS1v) | 客户端 mods | 依赖 TaCZ，枪模显示必需 |
-| **[Apex Legends Arsenal 0.1.16 · Opt4](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.16-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.16-Opt4-Handoff.zip)** | 导入内层 mrpack 到新实例 | 11 个 JAR + 1,809 份枪包文件；含本表所有模组，不含游戏或加载器 |
-| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.16-arsenal-neo121-full) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
-| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.16-arsenal-neo121-full) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
-| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.16-arsenal-neo121-full) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
-| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.16-arsenal-neo121-full) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
-| [Axle 1.2.0-alpha.29-htl.5](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.16-arsenal-neo121-full) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
+| **[Apex Legends Arsenal 0.1.17 · Opt13](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.17-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.17-Opt13.zip)** | 导入内层 mrpack 到新实例 | 11 个 JAR + 1,809 份枪包文件；含本表所有模组，不含游戏或加载器 |
+| [HT Input 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.17-arsenal-neo121-full) | 客户端 mods | 双键、滚轮、轮盘、FPS、两位小数灵敏度、120 FOV 滑块；叠加 Lurch 需搭配本包 Axle |
+| [HT FOV 1.2.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.17-arsenal-neo121-full) | 客户端 mods | 投影和 4:3 拉伸，TaCZ 可选；模组 ID 为 apexfovmdh |
+| [HT Optics 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.17-arsenal-neo121-full) | 客户端 mods | 依赖 TaCZ 1.2.x，不依赖武器包；设置页用 Cloth Config |
+| [HT Speed 1.0.0](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.17-arsenal-neo121-full) | 客户端 mods | 右上角显示水平速度 block/s，无其他模组前置 |
+| [Axle 1.2.0-alpha.29-htl.5](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.17-arsenal-neo121-full) | 使用身法时双端 mods | Unikon 的 MIT 项目，HTL 适配版；替换旧版，不与原版并装 |
 | [Cloth Config 15.0.166](https://modrinth.com/mod/cloth-config/version/hKRoaPL6) | 客户端 mods，可选 | NeoForge 版。用于 TaCZ 设置界面，包括枪声强度与开镜准心颜色 |
 | TaCZ 内置库 | 无需另装 | BCEL 6.6.1、Commons Math 3.6.1、LuaJ Core/JSE 3.0.8-figura、Simple Bedrock Model 2.6.4 |
 
+对应源码：[TaCZ](https://github.com/MCModderAnchor/TACZ/archive/3d994ee93683a0e6f6234bb07b49bd1fb26e26a2.zip) · [TaCZ 源码 JAR](https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2-sources.jar) · [Mesh Loader](https://github.com/VellEagle/TacZMeshLoader/archive/acd6dfeff768bea743229a976d6154983a147ae1.zip) · [Cloth Config](https://github.com/shedaniel/ClothConfig/archive/ac2c6f03f4a4a7886f19421a4bc8c171697c464f.zip)。第三方组件说明与许可位于 mrpack 的 `overrides/Arsenal-Info/`。
+
+### 可选光影
+
+**光影选装，默认不启用。** 在独立实例的 `mods/` 中放 NeoForge 1.21.1 版 [Iris 1.8.12](https://modrinth.com/mod/iris/version/t3ruzodq) 和 [Sodium 0.6.13](https://modrinth.com/mod/sodium/version/Pb3OXVqC)。把 [Complementary Reimagined r5.10.1](https://modrinth.com/shader/complementary-reimagined/version/fokAwHpM) 的 ZIP 原样放进 `shaderpacks/`，按需把[轻量预设](docs/0.1.17/ComplementaryReimagined_r5.10.1.zip.txt)与它并排放置。先备份原有配置，再选 RP Support → labPBR（RP_MODE=3）。预设不在 mrpack 中。
+
+其他光影要支持第一人称手持物的法线、材质和自发光通道；仅支持方块 PBR、泛光或水面倒影并不足够。此预设关闭方块镜面反射以减轻负担。枪口和枪身向邻近方块的局部补光是本模组的效果，不是光追、完整倒影或永久世界光源。
+
+### 旧版入口
+
+[0.1.16 Opt4 交接测试版](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.16-arsenal-neo121-full) · [原说明与清单](https://github.com/ht1580/htl-tacz-car/blob/54ce178330f4412a6814105631f83e6f919b48fc/README.md) · [原技能](skills/tacz-arsenal-0116/SKILL.md)。这些版本独立保留，不能混装。
+
 ---
 
-## 0.1.15 · NeoForge 1.21.1 正式版
+## 历史版本 · 0.1.15 NeoForge 1.21.1
 
-**下方的 Full.zip 安装方法和历史实测只针对 0.1.15，不用于上面的 Opt4 交接包。** 该版有 R-99、电冲、C.A.R.、VK-47 平行步枪、复仇女神五把武器及 48 件皮肤。
+**下方的 Full.zip 安装方法和历史实测只针对 0.1.15，不用于0.1.16 / 0.1.17 包。** 该版有 R-99、电冲、C.A.R.、VK-47 平行步枪、复仇女神五把武器及 48 件皮肤。
 
 **[下载 0.1.15 完整包](https://github.com/ht1580/htl-tacz-car/releases/download/v0.1.15-arsenal-neo121-full/Apex-Legends-Arsenal-0.1.15-NeoForge-1.21.1-Full.zip) · [发布说明](https://github.com/ht1580/htl-tacz-car/releases/tag/v0.1.15-arsenal-neo121-full)**　安装请下载 Full.zip，不要下载 GitHub 自动生成的 Source code。下面的模组已随包提供；Java、Minecraft、NeoForge 和可选光影另装。
 
